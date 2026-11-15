@@ -1869,7 +1869,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_CAN"
+		(property "Value" "VDD"
 			(at 90.17 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2106,7 +2106,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "71-WSL25126L500FEA18"
+		(property "SUPPLIER PART NUMBER 1" ""
 			(at 65.532 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2428,7 +2428,7 @@
 				)
 			)
 		)
-		(property "Value" "5V_CAN"
+		(property "Value" "VDD"
 			(at 57.15 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2959,7 +2959,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SUPPLIER PART NUMBER 1" "71-WSL25126L500FEA18"
+		(property "SUPPLIER PART NUMBER 1" ""
 			(at 80.01 94.742 0)
 			(hide yes)
 			(show_name no)
@@ -3146,7 +3146,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tcan337.pdf"
+		(property "Datasheet" ""
 			(at 97.79 88.9 0)
 			(hide yes)
 			(show_name no)

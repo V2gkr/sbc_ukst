@@ -35,7 +35,7 @@
 				)
 			)
 			(property "Footprint" "U_VFBGA424_STM"
-				(at 0 0 0)
+				(at 35.052 1.016 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -47,7 +47,7 @@
 				)
 			)
 			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32mp251a.pdf"
-				(at 0.254 11.684 0)
+				(at 57.658 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -5232,7 +5232,7 @@
 			(symbol "STM32MP257DAK3_6_1"
 				(polyline
 					(pts
-						(xy 7.62 5.08) (xy 7.62 -78.74)
+						(xy 26.67 5.08) (xy 26.67 -78.74)
 					)
 					(stroke
 						(width 0.127)
@@ -5244,7 +5244,7 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 -78.74) (xy 73.66 -78.74)
+						(xy 26.67 -78.74) (xy 73.66 -78.74)
 					)
 					(stroke
 						(width 0.127)
@@ -5256,7 +5256,7 @@
 				)
 				(polyline
 					(pts
-						(xy 73.66 5.08) (xy 7.62 5.08)
+						(xy 73.66 5.08) (xy 26.67 5.08)
 					)
 					(stroke
 						(width 0.127)
@@ -5333,7 +5333,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -25.4 0)
+					(at 19.05 -24.13 0)
 					(length 7.62)
 					(name "UCPD1_CC2"
 						(effects
@@ -5351,7 +5351,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -22.86 0)
+					(at 19.05 -21.59 0)
 					(length 7.62)
 					(name "UCPD1_CC1"
 						(effects
@@ -5369,7 +5369,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -71.12 0)
+					(at 19.05 -69.85 0)
 					(length 7.62)
 					(name "USBH_HS_TXRTUNE"
 						(effects
@@ -5387,7 +5387,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -48.26 0)
+					(at 19.05 -46.99 0)
 					(length 7.62)
 					(name "PCIE_CLKINP"
 						(effects
@@ -5405,7 +5405,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -45.72 0)
+					(at 19.05 -44.45 0)
 					(length 7.62)
 					(name "PCIE_CLKINN"
 						(effects
@@ -5423,7 +5423,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -38.1 0)
+					(at 19.05 -36.83 0)
 					(length 7.62)
 					(name "USBH_HS_DP"
 						(effects
@@ -5441,7 +5441,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -30.48 0)
+					(at 19.05 -29.21 0)
 					(length 7.62)
 					(name "USB3DR_DP"
 						(effects
@@ -5459,7 +5459,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -66.04 0)
+					(at 19.05 -64.77 0)
 					(length 7.62)
 					(name "USB3DR_TXRTUNE"
 						(effects
@@ -5477,7 +5477,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -55.88 0)
+					(at 19.05 -54.61 0)
 					(length 7.62)
 					(name "PCIE_CLKOUTP"
 						(effects
@@ -5495,7 +5495,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -5.08 0)
+					(at 19.05 -3.81 0)
 					(length 7.62)
 					(name "COMBOPHY_REXT"
 						(effects
@@ -5513,7 +5513,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -40.64 0)
+					(at 19.05 -39.37 0)
 					(length 7.62)
 					(name "USBH_HS_DM"
 						(effects
@@ -5531,7 +5531,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -33.02 0)
+					(at 19.05 -31.75 0)
 					(length 7.62)
 					(name "USB3DR_DM"
 						(effects
@@ -5549,7 +5549,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -53.34 0)
+					(at 19.05 -52.07 0)
 					(length 7.62)
 					(name "PCIE_CLKOUTN"
 						(effects
@@ -5711,7 +5711,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -17.78 0)
+					(at 19.05 -16.51 0)
 					(length 7.62)
 					(name "CSI_REXT"
 						(effects
@@ -7719,7 +7719,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -86.36 0)
+					(at 0 -99.06 0)
 					(length 7.62)
 					(name "VDDIO3"
 						(effects
@@ -7755,7 +7755,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -81.28 0)
+					(at 0 -87.63 0)
 					(length 7.62)
 					(name "VDDIO2"
 						(effects
@@ -7791,7 +7791,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -91.44 0)
+					(at 0 -111.76 0)
 					(length 7.62)
 					(name "VDDIO4"
 						(effects
@@ -7809,7 +7809,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -88.9 0)
+					(at 0 -101.6 0)
 					(length 7.62)
 					(name "VDDIO3"
 						(effects
@@ -7845,7 +7845,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -83.82 0)
+					(at 0 -90.17 0)
 					(length 7.62)
 					(name "VDDIO2"
 						(effects
@@ -7989,7 +7989,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -93.98 0)
+					(at 0 -114.3 0)
 					(length 7.62)
 					(name "VDDIO4"
 						(effects
@@ -10335,7 +10335,7 @@
 				)
 			)
 			(property "Footprint" "U_VFBGA424_STM"
-				(at 0 0 0)
+				(at 35.052 1.016 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -10347,7 +10347,7 @@
 				)
 			)
 			(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32mp251a.pdf"
-				(at 0.254 11.684 0)
+				(at 57.658 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -15532,7 +15532,7 @@
 			(symbol "STM32MP257DAK3_1_6_1"
 				(polyline
 					(pts
-						(xy 7.62 5.08) (xy 7.62 -78.74)
+						(xy 26.67 5.08) (xy 26.67 -78.74)
 					)
 					(stroke
 						(width 0.127)
@@ -15544,7 +15544,7 @@
 				)
 				(polyline
 					(pts
-						(xy 7.62 -78.74) (xy 73.66 -78.74)
+						(xy 26.67 -78.74) (xy 73.66 -78.74)
 					)
 					(stroke
 						(width 0.127)
@@ -15556,7 +15556,7 @@
 				)
 				(polyline
 					(pts
-						(xy 73.66 5.08) (xy 7.62 5.08)
+						(xy 73.66 5.08) (xy 26.67 5.08)
 					)
 					(stroke
 						(width 0.127)
@@ -15633,7 +15633,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -25.4 0)
+					(at 19.05 -24.13 0)
 					(length 7.62)
 					(name "UCPD1_CC2"
 						(effects
@@ -15651,7 +15651,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -22.86 0)
+					(at 19.05 -21.59 0)
 					(length 7.62)
 					(name "UCPD1_CC1"
 						(effects
@@ -15669,7 +15669,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -71.12 0)
+					(at 19.05 -69.85 0)
 					(length 7.62)
 					(name "USBH_HS_TXRTUNE"
 						(effects
@@ -15687,7 +15687,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -48.26 0)
+					(at 19.05 -46.99 0)
 					(length 7.62)
 					(name "PCIE_CLKINP"
 						(effects
@@ -15705,7 +15705,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -45.72 0)
+					(at 19.05 -44.45 0)
 					(length 7.62)
 					(name "PCIE_CLKINN"
 						(effects
@@ -15723,7 +15723,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -38.1 0)
+					(at 19.05 -36.83 0)
 					(length 7.62)
 					(name "USBH_HS_DP"
 						(effects
@@ -15741,7 +15741,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -30.48 0)
+					(at 19.05 -29.21 0)
 					(length 7.62)
 					(name "USB3DR_DP"
 						(effects
@@ -15759,7 +15759,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -66.04 0)
+					(at 19.05 -64.77 0)
 					(length 7.62)
 					(name "USB3DR_TXRTUNE"
 						(effects
@@ -15777,7 +15777,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -55.88 0)
+					(at 19.05 -54.61 0)
 					(length 7.62)
 					(name "PCIE_CLKOUTP"
 						(effects
@@ -15795,7 +15795,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -5.08 0)
+					(at 19.05 -3.81 0)
 					(length 7.62)
 					(name "COMBOPHY_REXT"
 						(effects
@@ -15813,7 +15813,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -40.64 0)
+					(at 19.05 -39.37 0)
 					(length 7.62)
 					(name "USBH_HS_DM"
 						(effects
@@ -15831,7 +15831,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -33.02 0)
+					(at 19.05 -31.75 0)
 					(length 7.62)
 					(name "USB3DR_DM"
 						(effects
@@ -15849,7 +15849,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -53.34 0)
+					(at 19.05 -52.07 0)
 					(length 7.62)
 					(name "PCIE_CLKOUTN"
 						(effects
@@ -16011,7 +16011,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -17.78 0)
+					(at 19.05 -16.51 0)
 					(length 7.62)
 					(name "CSI_REXT"
 						(effects
@@ -18019,7 +18019,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -86.36 0)
+					(at 0 -99.06 0)
 					(length 7.62)
 					(name "VDDIO3"
 						(effects
@@ -18055,7 +18055,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -81.28 0)
+					(at 0 -87.63 0)
 					(length 7.62)
 					(name "VDDIO2"
 						(effects
@@ -18091,7 +18091,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -91.44 0)
+					(at 0 -111.76 0)
 					(length 7.62)
 					(name "VDDIO4"
 						(effects
@@ -18109,7 +18109,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -88.9 0)
+					(at 0 -101.6 0)
 					(length 7.62)
 					(name "VDDIO3"
 						(effects
@@ -18145,7 +18145,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -83.82 0)
+					(at 0 -90.17 0)
 					(length 7.62)
 					(name "VDDIO2"
 						(effects
@@ -18289,7 +18289,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 -93.98 0)
+					(at 0 -114.3 0)
 					(length 7.62)
 					(name "VDDIO4"
 						(effects
@@ -18970,12 +18970,6 @@
 		(uuid "8875be68-daff-4813-93d1-5b7c50b1bbab")
 	)
 	(junction
-		(at 328.93 180.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "931eb3f1-5c5f-4737-9555-0b3162aaa552")
-	)
-	(junction
 		(at 218.44 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -19220,16 +19214,16 @@
 		(uuid "bf8bf3a9-a61a-4b2f-bb70-62188d6f8ca4")
 	)
 	(no_connect
+		(at 72.39 135.89)
+		(uuid "c5eb0b02-615f-4ab2-a77b-a87fe7a742e0")
+	)
+	(no_connect
 		(at 35.56 229.87)
 		(uuid "c8ff0325-74ad-4807-a076-74a82d55ee9e")
 	)
 	(no_connect
 		(at 35.56 201.93)
 		(uuid "ce99c3b0-497f-40af-b682-57df2f095f16")
-	)
-	(no_connect
-		(at 72.39 135.89)
-		(uuid "d1ad32d2-902d-4f21-a2e3-5f1945eff3e8")
 	)
 	(no_connect
 		(at 72.39 90.17)
@@ -20464,16 +20458,6 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 182.88) (xy 313.69 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f1cf6f7-eebb-42bf-a514-f42a08726cba")
-	)
-	(wire
-		(pts
 			(xy 293.37 123.19) (xy 313.69 123.19)
 		)
 		(stroke
@@ -21304,16 +21288,6 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 182.88) (xy 328.93 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c9603fe-844b-41be-8008-4d10c7152f56")
-	)
-	(wire
-		(pts
 			(xy 334.01 115.57) (xy 346.71 115.57)
 		)
 		(stroke
@@ -21904,16 +21878,6 @@
 	)
 	(wire
 		(pts
-			(xy 328.93 182.88) (xy 328.93 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d06f558a-cf26-4c0b-80ea-6cab4356ac58")
-	)
-	(wire
-		(pts
 			(xy 255.27 201.93) (xy 255.27 199.39)
 		)
 		(stroke
@@ -21971,16 +21935,6 @@
 			(type default)
 		)
 		(uuid "d6b53d62-d05a-4b31-b490-8d2ccef5a3dc")
-	)
-	(wire
-		(pts
-			(xy 138.43 74.93) (xy 162.56 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7ce1c52-e85c-4345-bd46-c9153484eb53")
 	)
 	(wire
 		(pts
@@ -22942,16 +22896,6 @@
 		)
 		(uuid "43174efd-a99b-4da2-b82d-97fa454662ac")
 	)
-	(label "SDRAM_SDCKE0"
-		(at 87.63 138.43 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "446c3bf3-dcc1-4dbb-81d9-efbb39c4c36f")
-	)
 	(label "UDQS"
 		(at 107.95 184.15 180)
 		(effects
@@ -23422,16 +23366,6 @@
 		)
 		(uuid "8ed83d54-a7eb-470b-acb6-84c7d3d2ec36")
 	)
-	(label "SDRAM_SDCKE"
-		(at 293.37 182.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "92259ce7-8bf4-4ecf-aa25-eea1447b6119")
-	)
 	(label "SDRAM_DATA1"
 		(at 255.27 111.76 180)
 		(effects
@@ -23551,16 +23485,6 @@
 			(justify right bottom)
 		)
 		(uuid "a3ecadd5-8bb0-4183-8f88-955885794b66")
-	)
-	(label "SDRAM_SDCKE0"
-		(at 162.56 74.93 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a53b184c-f37d-452b-95f6-abf9e06131ca")
 	)
 	(label "SDRAM_SDNCAS"
 		(at 162.56 87.63 180)
@@ -23781,6 +23705,16 @@
 			(justify left bottom)
 		)
 		(uuid "d6bd5939-d6d1-4c68-a020-d749646415df")
+	)
+	(label "SDRAM_SDCKE"
+		(at 87.63 138.43 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d8028ffb-e2bd-4fda-b2a0-c054bbb4abc6")
 	)
 	(label "SDRAM_ADDR1"
 		(at 87.63 82.55 180)
@@ -24439,85 +24373,6 @@
 			(project "sbc_ukst"
 				(path "/d33d6e1f-e18a-4795-a869-09cae8a7419a/cf3dfc26-89cb-4d8a-b1a6-a9681912c363"
 					(reference "C206")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 317.5 182.88 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1b9e142d-d5f0-470f-9e46-25d8cef3d3dc")
-		(property "Reference" "R229"
-			(at 322.58 181.864 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "56"
-			(at 312.166 182.118 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 317.5 184.658 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 317.5 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "99ce5f74-b88b-4973-9994-945276293c08")
-		)
-		(pin "1"
-			(uuid "6dab3264-3507-4d96-9451-9f10324e4da4")
-		)
-		(instances
-			(project "sbc_ukst"
-				(path "/d33d6e1f-e18a-4795-a869-09cae8a7419a/cf3dfc26-89cb-4d8a-b1a6-a9681912c363"
-					(reference "R229")
 					(unit 1)
 				)
 			)
@@ -25449,7 +25304,7 @@
 			)
 		)
 		(property "Footprint" "U_VFBGA424_STM"
-			(at 26.67 62.23 0)
+			(at 61.722 61.214 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25461,7 +25316,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32mp251a.pdf"
-			(at 26.924 50.546 0)
+			(at 84.328 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26757,15 +26612,7 @@
 		)
 		(instances
 			(project "sbc_ukst"
-				(path "/d33d6e1f-e18a-4795-a869-09cae8a7419a/646647ac-9564-4354-881d-18c1a4ff1cd7"
-					(reference "U201")
-					(unit 3)
-				)
 				(path "/d33d6e1f-e18a-4795-a869-09cae8a7419a/cf3dfc26-89cb-4d8a-b1a6-a9681912c363"
-					(reference "U201")
-					(unit 3)
-				)
-				(path "/d33d6e1f-e18a-4795-a869-09cae8a7419a/d6b1d3da-f5f4-41a4-989f-ef5cd6938864"
 					(reference "U201")
 					(unit 3)
 				)
@@ -28805,7 +28652,7 @@
 			)
 		)
 		(property "Footprint" "U_VFBGA424_STM"
-			(at 35.56 158.75 0)
+			(at 70.612 157.734 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28817,7 +28664,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32mp251a.pdf"
-			(at 35.814 147.066 0)
+			(at 93.218 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30113,15 +29960,7 @@
 		)
 		(instances
 			(project "sbc_ukst"
-				(path "/d33d6e1f-e18a-4795-a869-09cae8a7419a/646647ac-9564-4354-881d-18c1a4ff1cd7"
-					(reference "U201")
-					(unit 4)
-				)
 				(path "/d33d6e1f-e18a-4795-a869-09cae8a7419a/cf3dfc26-89cb-4d8a-b1a6-a9681912c363"
-					(reference "U201")
-					(unit 4)
-				)
-				(path "/d33d6e1f-e18a-4795-a869-09cae8a7419a/d6b1d3da-f5f4-41a4-989f-ef5cd6938864"
 					(reference "U201")
 					(unit 4)
 				)
