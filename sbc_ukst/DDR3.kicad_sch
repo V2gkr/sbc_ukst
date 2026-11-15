@@ -19748,16 +19748,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 85.09) (xy 162.56 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11798efd-2560-4f7b-a128-7faac97d83f4")
-	)
-	(wire
-		(pts
 			(xy 334.01 160.02) (xy 345.44 160.02)
 		)
 		(stroke
@@ -19815,16 +19805,6 @@
 			(type default)
 		)
 		(uuid "138733db-e8cf-46f8-bffd-3e72f4af2a98")
-	)
-	(wire
-		(pts
-			(xy 138.43 123.19) (xy 162.56 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "141d1062-90c2-4a96-99ee-e9d0419df3fb")
 	)
 	(bus
 		(pts
@@ -20025,16 +20005,6 @@
 			(type default)
 		)
 		(uuid "276dd30f-2fb5-41ca-98c5-7bb216a2fdaf")
-	)
-	(wire
-		(pts
-			(xy 138.43 107.95) (xy 162.56 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c6546b4-6b80-442b-9d2d-f2dc1e274665")
 	)
 	(wire
 		(pts
@@ -20348,26 +20318,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 95.25) (xy 162.56 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "479e90ff-1dc9-4af7-9acd-fbda43c80d29")
-	)
-	(bus
-		(pts
-			(xy 138.43 102.87) (xy 162.56 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a0ed45b-34e8-47b0-9182-1da02caef74f")
-	)
-	(wire
-		(pts
 			(xy 240.03 129.54) (xy 255.27 129.54)
 		)
 		(stroke
@@ -20468,16 +20418,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 72.39) (xy 162.56 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f79e718-48b6-4ce5-a3d5-fbcc30c58b70")
-	)
-	(wire
-		(pts
 			(xy 293.37 165.1) (xy 313.69 165.1)
 		)
 		(stroke
@@ -20548,16 +20488,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 125.73) (xy 162.56 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5633403d-0fa4-47a8-b0c0-199427e723cb")
-	)
-	(wire
-		(pts
 			(xy 290.83 78.74) (xy 303.53 78.74)
 		)
 		(stroke
@@ -20565,16 +20495,6 @@
 			(type default)
 		)
 		(uuid "56ee0190-f8cf-45f5-856d-9b398e280299")
-	)
-	(wire
-		(pts
-			(xy 138.43 105.41) (xy 162.56 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "575d4d87-a823-4e7c-8def-812032dc386e")
 	)
 	(wire
 		(pts
@@ -20615,26 +20535,6 @@
 			(type default)
 		)
 		(uuid "5e44761b-e75c-41ad-8990-0a73b8fcc06c")
-	)
-	(wire
-		(pts
-			(xy 138.43 120.65) (xy 162.56 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6034daed-e016-4e54-a7e8-c630711acc9a")
-	)
-	(wire
-		(pts
-			(xy 138.43 90.17) (xy 162.56 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6171cf8c-eec5-43f4-81bd-1ba6fc47ba9b")
 	)
 	(wire
 		(pts
@@ -20908,16 +20808,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 80.01) (xy 162.56 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "792136c6-defd-45fb-bbbf-7e6ceb97a011")
-	)
-	(wire
-		(pts
 			(xy 96.52 209.55) (xy 107.95 209.55)
 		)
 		(stroke
@@ -21028,16 +20918,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 97.79) (xy 162.56 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84ee2178-e3b5-4a2e-be7c-6911c48faab7")
-	)
-	(wire
-		(pts
 			(xy 321.31 148.59) (xy 328.93 148.59)
 		)
 		(stroke
@@ -21055,16 +20935,6 @@
 			(type default)
 		)
 		(uuid "85c717d3-c523-49ee-be9a-5dc5de62a07e")
-	)
-	(wire
-		(pts
-			(xy 138.43 113.03) (xy 162.56 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "873091b9-e992-40a1-b80c-f03c97b8eeb6")
 	)
 	(wire
 		(pts
@@ -21245,16 +21115,6 @@
 			(type default)
 		)
 		(uuid "9a282607-f7ed-4fe0-9692-3655a24ea4a4")
-	)
-	(wire
-		(pts
-			(xy 138.43 82.55) (xy 162.56 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a4fcbd6-cb53-4296-a387-27ba9f2f6cf5")
 	)
 	(wire
 		(pts
@@ -21468,16 +21328,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 115.57) (xy 162.56 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad65ac50-6351-43d2-b407-7503a6cb5f43")
-	)
-	(wire
-		(pts
 			(xy 328.93 115.57) (xy 334.01 115.57)
 		)
 		(stroke
@@ -21515,16 +21365,6 @@
 			(type default)
 		)
 		(uuid "afabccb5-162f-46e2-b6c4-4d9a4e1c7b9f")
-	)
-	(wire
-		(pts
-			(xy 138.43 92.71) (xy 162.56 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "afdebde9-2fdd-48c3-8e81-a0c92bee1ac1")
 	)
 	(wire
 		(pts
@@ -21585,16 +21425,6 @@
 			(type default)
 		)
 		(uuid "b3e17cb9-a028-4136-bf04-9b3c3d0a2992")
-	)
-	(wire
-		(pts
-			(xy 138.43 77.47) (xy 162.56 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3f20b3c-b234-453f-afe0-8f6022addc6f")
 	)
 	(wire
 		(pts
@@ -21675,16 +21505,6 @@
 			(type default)
 		)
 		(uuid "c1b4ad5a-2a8c-427c-b5a5-a8838ac7bd0c")
-	)
-	(bus
-		(pts
-			(xy 138.43 100.33) (xy 162.56 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c39cf9e9-c66e-491e-8e4d-e3cbc0212c26")
 	)
 	(bus
 		(pts
@@ -21965,16 +21785,6 @@
 			(type default)
 		)
 		(uuid "dab4fdd9-f5fa-43be-b751-0448f258b170")
-	)
-	(wire
-		(pts
-			(xy 138.43 87.63) (xy 162.56 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc9293a7-41c3-4730-8bde-6facb4ee577e")
 	)
 	(wire
 		(pts
@@ -22496,16 +22306,6 @@
 		)
 		(uuid "08940654-6b1f-4cd1-80c1-c83366dee406")
 	)
-	(label "SDRAM_SDNWE"
-		(at 162.56 85.09 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "08d8dfcf-71c4-483a-99d6-c9e2c826c89d")
-	)
 	(label "UDSQN"
 		(at 107.95 196.85 180)
 		(effects
@@ -22515,16 +22315,6 @@
 			(justify right bottom)
 		)
 		(uuid "0cab1c22-7ced-4369-9b20-f1ecdde49925")
-	)
-	(label "LDQS"
-		(at 162.56 105.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0dfa6a75-8b54-4dec-99dc-52c1d027ce5a")
 	)
 	(label "LDQS"
 		(at 254 154.94 180)
@@ -22625,26 +22415,6 @@
 			(justify left bottom)
 		)
 		(uuid "1e1cef32-36f3-4bbd-8fc0-346add191fcf")
-	)
-	(label "SDRAM_DATA[0..15]"
-		(at 162.56 102.87 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1f5fc61d-b941-4ff7-8194-5bcab1943d83")
-	)
-	(label "SDRAM_SDNRAS"
-		(at 162.56 90.17 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1f8828c6-4df4-4bec-9cce-e33ed8970466")
 	)
 	(label "SDRAM_DATA5"
 		(at 19.05 171.45 0)
@@ -22996,16 +22766,6 @@
 		)
 		(uuid "4fad0d79-b4f9-4b36-8ad0-0a65e795ab69")
 	)
-	(label "UDSQN"
-		(at 162.56 115.57 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "54401b94-9142-484d-aef7-8a8f07f4b1e0")
-	)
 	(label "SDRAM_ADDR[0..14]"
 		(at 171.45 105.41 0)
 		(effects
@@ -23106,16 +22866,6 @@
 		)
 		(uuid "67727027-e14b-40a2-9cc6-80d690c40067")
 	)
-	(label "SDRAM_CK"
-		(at 162.56 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6bf90efd-81de-4e11-9dc2-9a705338ed41")
-	)
 	(label "SDRAM_BA0"
 		(at 87.63 74.93 180)
 		(effects
@@ -23145,16 +22895,6 @@
 			(justify left bottom)
 		)
 		(uuid "70f86175-aefe-4c59-b9b2-229322041f6f")
-	)
-	(label "UDQS"
-		(at 162.56 113.03 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "729a0d7e-331a-405a-9924-efdffb56dd5e")
 	)
 	(label "SDRAM_ADDR11"
 		(at 293.37 143.51 0)
@@ -23195,16 +22935,6 @@
 			(justify right bottom)
 		)
 		(uuid "76614e9e-5af8-4674-b3fb-85be1a7d9e54")
-	)
-	(label "SDRAM_ODT"
-		(at 162.56 82.55 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "77a1cb5e-9cf0-40cf-9d0b-17b63db5400d")
 	)
 	(label "SDRAM_SDNE0"
 		(at 293.37 170.18 0)
@@ -23456,16 +23186,6 @@
 		)
 		(uuid "a1176fbe-c631-4ed0-b23e-80cef42e8d24")
 	)
-	(label "SDRAM_BA1"
-		(at 162.56 95.25 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a2907b80-4781-4e73-a4e5-0cb17a04c1a0")
-	)
 	(label "SDRAM_SDNE0"
 		(at 87.63 133.35 180)
 		(effects
@@ -23475,26 +23195,6 @@
 			(justify right bottom)
 		)
 		(uuid "a338dbf7-4779-4ed0-9254-f0099e614f5a")
-	)
-	(label "RESET"
-		(at 162.56 125.73 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a3ecadd5-8bb0-4183-8f88-955885794b66")
-	)
-	(label "SDRAM_SDNCAS"
-		(at 162.56 87.63 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a7266791-f782-4fe9-ad26-ab087b172cfc")
 	)
 	(label "SDRAM_ADDR11"
 		(at 87.63 113.03 180)
@@ -23566,16 +23266,6 @@
 		)
 		(uuid "ba0b1e4b-a84a-460f-8c19-28f3a8b0d65c")
 	)
-	(label "SDRAM_CKN"
-		(at 162.56 80.01 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bb4b0020-2405-46e5-a58d-12cccc212811")
-	)
 	(label "SDRAM_ADDR2"
 		(at 193.04 114.3 0)
 		(effects
@@ -23595,16 +23285,6 @@
 			(justify right bottom)
 		)
 		(uuid "bf127161-e8a7-4d6f-85ab-a2360ae0d44a")
-	)
-	(label "SDRAM_SDNE0"
-		(at 162.56 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c10e8160-0171-44b5-9f6a-a2b9d33b149d")
 	)
 	(label "SDRAM_CKN"
 		(at 193.04 187.96 0)
@@ -23655,16 +23335,6 @@
 			(justify left bottom)
 		)
 		(uuid "c9d9f04a-cb46-44f3-87eb-86dc009a604b")
-	)
-	(label "SDRAM_ADDR[0..14]"
-		(at 162.56 100.33 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ca10aaa0-2c00-4227-b9c6-138d6c972e38")
 	)
 	(label "SDRAM_BA0"
 		(at 293.37 160.02 0)
@@ -23816,26 +23486,6 @@
 		)
 		(uuid "ea42ac3c-a8eb-4b8a-ab09-84ffbdd2e8f5")
 	)
-	(label "LDQSN"
-		(at 162.56 107.95 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ef37803b-4b8a-4c56-b140-85fd92517a9d")
-	)
-	(label "SDRAM_BA0"
-		(at 162.56 92.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ef70bf24-fcad-4408-b9e8-43b47258e36f")
-	)
 	(label "SDRAM_DATA4"
 		(at 255.27 119.38 180)
 		(effects
@@ -23845,16 +23495,6 @@
 			(justify right bottom)
 		)
 		(uuid "eff4217b-6e24-4016-a376-928a9203d021")
-	)
-	(label "SDRAM_BA2"
-		(at 162.56 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f03a8d2c-586b-4711-9fb4-5f8566af4702")
 	)
 	(label "SDRAM_SDNCAS"
 		(at 87.63 67.31 180)
@@ -23866,16 +23506,6 @@
 		)
 		(uuid "f8823152-4cfb-4268-9aca-38919e9bd31c")
 	)
-	(label "UDM"
-		(at 162.56 123.19 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f8ecbc1a-60b3-4a2b-867e-988ea0291250")
-	)
 	(label "SDRAM_ADDR7"
 		(at 87.63 110.49 180)
 		(effects
@@ -23885,16 +23515,6 @@
 			(justify right bottom)
 		)
 		(uuid "f92a2185-58c8-4137-b548-8bf4a19f537e")
-	)
-	(label "LDM"
-		(at 162.56 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fd3415ee-6da5-4c31-9421-79b7d3b7edb3")
 	)
 	(symbol
 		(lib_id "power:GND")

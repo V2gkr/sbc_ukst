@@ -8501,7 +8501,7 @@
 		(uuid "54ca83fc-de3b-4ef0-93fa-b48886255b53")
 	)
 	(hierarchical_label "RGMII{TXD[0..3] TXCTL TXCLK RXD[0..3] RXCTL RXCLK MDIO MDC MDINT}"
-		(shape input)
+		(shape bidirectional)
 		(at 24.13 17.78 0)
 		(effects
 			(font

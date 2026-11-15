@@ -2732,7 +2732,7 @@
 		(uuid "f93d5f72-deb4-49ee-b863-608f2666f929")
 	)
 	(hierarchical_label "DETECT"
-		(shape input)
+		(shape output)
 		(at 50.8 35.56 180)
 		(effects
 			(font
@@ -2743,7 +2743,7 @@
 		(uuid "5c1ae5eb-5684-4ffd-a740-1f46d482be50")
 	)
 	(hierarchical_label "SDIO{DAT0 DAT1 DAT2 DAT3 CMD CLK}"
-		(shape input)
+		(shape bidirectional)
 		(at 52.07 16.51 180)
 		(effects
 			(font

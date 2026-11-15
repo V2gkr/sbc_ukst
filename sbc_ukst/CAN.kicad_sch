@@ -1836,7 +1836,7 @@
 		(uuid "b7a136a5-26a5-4db6-bc5b-352e764424f0")
 	)
 	(hierarchical_label "RXCAN"
-		(shape input)
+		(shape output)
 		(at 74.93 86.36 180)
 		(effects
 			(font

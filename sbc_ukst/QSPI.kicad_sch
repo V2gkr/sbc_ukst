@@ -2040,7 +2040,7 @@
 		(uuid "f1305c4c-5e8a-4bbf-8bb6-3948bdeed2e6")
 	)
 	(hierarchical_label "EEPROM{MOSI MISO SCK CS WP}"
-		(shape input)
+		(shape bidirectional)
 		(at 185.42 31.75 0)
 		(effects
 			(font
@@ -2051,7 +2051,7 @@
 		(uuid "afcbf3e0-a6eb-4257-b263-61a71e785a71")
 	)
 	(hierarchical_label "QSPI{CS CLK D[0..3]}"
-		(shape input)
+		(shape bidirectional)
 		(at 88.9 35.56 0)
 		(effects
 			(font
