@@ -27440,40 +27440,172 @@
 		(uuid "fae2bd42-9b25-48ec-a92f-a969386be8c3")
 	)
 	(no_connect
+		(at 298.45 120.65)
+		(uuid "0058167e-33ca-4b13-aa0e-fafe20372332")
+	)
+	(no_connect
 		(at 227.33 102.87)
 		(uuid "01beddc1-71a8-4766-9264-a60eed9bc1b8")
+	)
+	(no_connect
+		(at 298.45 128.27)
+		(uuid "03dc5909-e2da-411a-9b7b-22f50cd6ef8e")
+	)
+	(no_connect
+		(at 161.29 77.47)
+		(uuid "0812d673-30cc-418a-8357-05bf2abe6dbe")
+	)
+	(no_connect
+		(at 161.29 195.58)
+		(uuid "087ce4b4-0680-4e41-a791-513adefe0734")
 	)
 	(no_connect
 		(at 227.33 128.27)
 		(uuid "09244776-fae4-48c3-be85-6c775406aca1")
 	)
 	(no_connect
+		(at 120.65 223.52)
+		(uuid "0a8fdacb-1e16-45c8-9045-5f2409a528da")
+	)
+	(no_connect
+		(at 298.45 143.51)
+		(uuid "0bbbced6-4bc2-4d28-9a09-c72e7b6bef09")
+	)
+	(no_connect
+		(at 298.45 118.11)
+		(uuid "1740a1dc-fab0-43d7-93cd-a05675231dc5")
+	)
+	(no_connect
+		(at 120.65 140.97)
+		(uuid "179a038e-dc3f-41ec-9217-06eb3c567ce6")
+	)
+	(no_connect
+		(at 161.29 208.28)
+		(uuid "1cacc247-f479-4f38-bd91-2f24b6eb8cc4")
+	)
+	(no_connect
+		(at 161.29 220.98)
+		(uuid "1eb636ed-ced4-400d-afbe-f63f0f205d1a")
+	)
+	(no_connect
+		(at 161.29 85.09)
+		(uuid "20dcb538-37c3-4811-9e00-38ccdfab7005")
+	)
+	(no_connect
+		(at 120.65 128.27)
+		(uuid "2462ccc3-bf09-41fc-9020-a13e88b5bbc5")
+	)
+	(no_connect
+		(at 298.45 151.13)
+		(uuid "2679032a-82ce-4b10-9817-fdc49e7cccc9")
+	)
+	(no_connect
 		(at 298.45 106.68)
 		(uuid "2872afbf-c2a7-47e9-8ad5-2e8338dc0147")
+	)
+	(no_connect
+		(at 161.29 193.04)
+		(uuid "2b37c61f-1ab3-46bb-8f3c-555044567406")
 	)
 	(no_connect
 		(at 227.33 135.89)
 		(uuid "2e1ae4e8-8e7f-481e-8f4e-7a47f00ebb1f")
 	)
 	(no_connect
+		(at 298.45 158.75)
+		(uuid "2e4edbac-6165-43f9-9f70-9fca2f6c5da6")
+	)
+	(no_connect
+		(at 298.45 125.73)
+		(uuid "3048fd63-2214-4d2a-a987-caa95baae2dc")
+	)
+	(no_connect
 		(at 227.33 107.95)
 		(uuid "327e7b42-436b-4938-9826-b0c874bda7bf")
+	)
+	(no_connect
+		(at 161.29 223.52)
+		(uuid "35dc7ee8-e998-46a0-bf53-6d36b4de0406")
+	)
+	(no_connect
+		(at 120.65 110.49)
+		(uuid "36428adb-3673-4ecd-9763-5f53f28e74e2")
+	)
+	(no_connect
+		(at 120.65 215.9)
+		(uuid "37117579-6c59-4c00-8593-12a4ea261c89")
+	)
+	(no_connect
+		(at 161.29 133.35)
+		(uuid "39ce32c7-a7b4-4f6c-8f78-faf1939a9c20")
+	)
+	(no_connect
+		(at 161.29 82.55)
+		(uuid "3e9ddac7-48e0-49d9-84b1-f541c0ae56db")
+	)
+	(no_connect
+		(at 120.65 118.11)
+		(uuid "3f42dfe1-eb64-40d0-8a2c-1d17eff72c3d")
+	)
+	(no_connect
+		(at 161.29 128.27)
+		(uuid "4397ae07-1757-4569-9d03-be959c3c31be")
 	)
 	(no_connect
 		(at 298.45 114.3)
 		(uuid "440755f5-6847-49e5-a703-7cc61bd15f72")
 	)
 	(no_connect
+		(at 120.65 233.68)
+		(uuid "47f0eb5b-6774-4d00-b6a8-d537290f62f0")
+	)
+	(no_connect
 		(at 298.45 83.82)
 		(uuid "4c31214c-c82f-4140-a584-c9cc5f9b8601")
+	)
+	(no_connect
+		(at 161.29 226.06)
+		(uuid "4caa012d-93d2-4827-bd8c-f23476307665")
+	)
+	(no_connect
+		(at 120.65 90.17)
+		(uuid "4cd88eb8-89d7-42b8-bc0f-ae51ab6d6847")
 	)
 	(no_connect
 		(at 227.33 90.17)
 		(uuid "4ec59c76-b31a-408e-9be6-ac5a92e4bd99")
 	)
 	(no_connect
+		(at 298.45 168.91)
+		(uuid "4fd929f6-96de-47f0-acf6-ccc4c63c18f9")
+	)
+	(no_connect
+		(at 298.45 173.99)
+		(uuid "534ce25c-09e7-4c05-8c01-6e37d6293c4c")
+	)
+	(no_connect
+		(at 161.29 74.93)
+		(uuid "594978c0-cf70-4459-bf5b-daed092d4884")
+	)
+	(no_connect
+		(at 161.29 241.3)
+		(uuid "5ab668b3-1779-4c76-9d68-4285f4b4addd")
+	)
+	(no_connect
+		(at 161.29 238.76)
+		(uuid "5b005a88-c16a-40d5-9533-8af65f8b6743")
+	)
+	(no_connect
+		(at 120.65 180.34)
+		(uuid "5dbe1ebc-01ac-43fc-8ddb-85d6453ea8d1")
+	)
+	(no_connect
 		(at 227.33 120.65)
 		(uuid "5dd848a1-34da-4d7c-805a-32db596973f3")
+	)
+	(no_connect
+		(at 120.65 120.65)
+		(uuid "5dfe542b-64f3-4d17-833a-9db63105b743")
 	)
 	(no_connect
 		(at 227.33 105.41)
@@ -27484,8 +27616,44 @@
 		(uuid "60b51cfc-64b1-4bbb-8832-e36a35eb92b5")
 	)
 	(no_connect
+		(at 120.65 220.98)
+		(uuid "6a5d3f3c-1636-4d26-82ff-6375f4beb4e6")
+	)
+	(no_connect
+		(at 161.29 187.96)
+		(uuid "6b33263d-8984-43d4-8f87-b226d1d517fd")
+	)
+	(no_connect
+		(at 161.29 138.43)
+		(uuid "6cba018c-5801-45df-8d8f-ea487cd9dcad")
+	)
+	(no_connect
+		(at 161.29 182.88)
+		(uuid "6e2fde74-adbf-4a5a-8814-943ea05270e4")
+	)
+	(no_connect
 		(at 298.45 91.44)
 		(uuid "6e40b50b-9047-4f9c-afbf-117410301d8f")
+	)
+	(no_connect
+		(at 161.29 105.41)
+		(uuid "72e9fb47-4f3a-49cf-ac3b-5b00e2a3bb71")
+	)
+	(no_connect
+		(at 161.29 80.01)
+		(uuid "7522e99d-ed72-4a69-98f4-366388ac4466")
+	)
+	(no_connect
+		(at 298.45 171.45)
+		(uuid "7753587a-cf7a-43d1-beeb-0996c76193cf")
+	)
+	(no_connect
+		(at 161.29 231.14)
+		(uuid "77a3136c-6ace-422e-b571-605def37420b")
+	)
+	(no_connect
+		(at 161.29 233.68)
+		(uuid "79195e1e-24c1-4653-ad7d-e1a101783a50")
 	)
 	(no_connect
 		(at 227.33 92.71)
@@ -27496,8 +27664,24 @@
 		(uuid "7aa45179-4bf8-43b4-b2c8-17da05438849")
 	)
 	(no_connect
+		(at 161.29 185.42)
+		(uuid "7cf099ca-8d0a-4ab1-bf85-3df0a4a771d4")
+	)
+	(no_connect
 		(at 227.33 85.09)
 		(uuid "7dbfcfd3-a8c0-46a0-bd30-7c80af65318c")
+	)
+	(no_connect
+		(at 161.29 100.33)
+		(uuid "7fa3928a-353b-451b-9fba-aff477ac74bf")
+	)
+	(no_connect
+		(at 161.29 135.89)
+		(uuid "857f94e0-9264-4985-b1a8-7c4382c9cf22")
+	)
+	(no_connect
+		(at 298.45 153.67)
+		(uuid "871a2796-b944-4399-94e7-b79e7c28319f")
 	)
 	(no_connect
 		(at 298.45 111.76)
@@ -27512,32 +27696,116 @@
 		(uuid "8c0f6c40-910f-45a0-bbaa-80e2c70ca11d")
 	)
 	(no_connect
+		(at 120.65 138.43)
+		(uuid "8c8b0a40-b91c-4604-9583-b4aacdf08222")
+	)
+	(no_connect
+		(at 120.65 123.19)
+		(uuid "8f3acb83-0b1e-4792-b401-1e82f9c58c01")
+	)
+	(no_connect
 		(at 298.45 189.23)
 		(uuid "90cfdf0e-f7d4-41ae-8221-4b017237aed9")
+	)
+	(no_connect
+		(at 161.29 205.74)
+		(uuid "93a17ea6-998f-4c06-b83b-bd8d283a6806")
+	)
+	(no_connect
+		(at 161.29 210.82)
+		(uuid "966b8915-6685-4481-bf80-982072828b98")
+	)
+	(no_connect
+		(at 161.29 87.63)
+		(uuid "97e2ffd4-ace5-449d-a920-a7c33dbc730d")
+	)
+	(no_connect
+		(at 298.45 156.21)
+		(uuid "9a98113d-9bb4-480f-bfd2-501c5da7bf3c")
+	)
+	(no_connect
+		(at 161.29 190.5)
+		(uuid "a45568f6-61e7-45a7-81fc-6cc2f6f4d515")
+	)
+	(no_connect
+		(at 298.45 123.19)
+		(uuid "a55d32c5-ae50-468a-91dc-0abfc6f3b918")
+	)
+	(no_connect
+		(at 298.45 140.97)
+		(uuid "aa3b408b-ba91-4449-b911-4a568c941ad7")
+	)
+	(no_connect
+		(at 120.65 107.95)
+		(uuid "b0856e1b-740d-49f2-b498-1c29d25d2146")
+	)
+	(no_connect
+		(at 120.65 143.51)
+		(uuid "b1ac8d83-fb22-4fd4-8b31-4e50c1ae10f7")
 	)
 	(no_connect
 		(at 298.45 104.14)
 		(uuid "b3ca815c-527e-44fb-b3bf-d7c9d3156f3a")
 	)
 	(no_connect
+		(at 120.65 95.25)
+		(uuid "b3e6ee3e-d264-4530-8b8d-5abe2cf8ee4f")
+	)
+	(no_connect
 		(at 227.33 87.63)
 		(uuid "b7a698b4-36bf-4212-bd45-499f46620075")
+	)
+	(no_connect
+		(at 120.65 243.84)
+		(uuid "b8f7c0b9-3eef-441f-9e2f-afb3b505a0c3")
+	)
+	(no_connect
+		(at 120.65 146.05)
+		(uuid "bac8ec81-cc4e-4d98-93df-f8ecc2898e23")
+	)
+	(no_connect
+		(at 120.65 82.55)
+		(uuid "bfef5850-af19-46e9-a891-9a933e4628f4")
 	)
 	(no_connect
 		(at 227.33 82.55)
 		(uuid "c0fe2e25-a4be-4f4c-8324-d006eddc9d83")
 	)
 	(no_connect
+		(at 120.65 115.57)
+		(uuid "c205a52f-10aa-4bb1-8e83-08dae5288b59")
+	)
+	(no_connect
 		(at 298.45 96.52)
 		(uuid "c3db4975-5e7e-45d6-8729-c62de8808ab7")
+	)
+	(no_connect
+		(at 120.65 238.76)
+		(uuid "cb9981bc-b50a-40a0-a275-87f2eb762841")
+	)
+	(no_connect
+		(at 161.29 198.12)
+		(uuid "cc18bc61-d475-47cb-937f-04c17d9b367c")
 	)
 	(no_connect
 		(at 227.33 123.19)
 		(uuid "d144ef3e-b5f7-4329-98d9-0bcfa62c96fc")
 	)
 	(no_connect
+		(at 120.65 228.6)
+		(uuid "d439d109-aa33-4c5a-b728-49fce72a9202")
+	)
+	(no_connect
 		(at 227.33 133.35)
 		(uuid "d4a29394-38fa-481c-bb03-af229ee02899")
+	)
+	(no_connect
+		(at 120.65 185.42)
+		(uuid "d5deb977-bdad-43c1-acfc-f8f4bd8289c9")
+	)
+	(no_connect
+		(at 161.29 200.66)
+		(uuid "d7cad665-6a52-4d2d-a99c-6f6f3110a8e6")
 	)
 	(no_connect
 		(at 227.33 97.79)
@@ -27548,12 +27816,40 @@
 		(uuid "d8fd2b34-9c58-44a6-b56d-0c74544af90c")
 	)
 	(no_connect
+		(at 161.29 218.44)
+		(uuid "dd7deb19-1f08-405d-9dd6-4a0af97bc260")
+	)
+	(no_connect
+		(at 298.45 161.29)
+		(uuid "df0c59c2-413a-482a-ac8c-22a1ae262007")
+	)
+	(no_connect
+		(at 161.29 243.84)
+		(uuid "df3caefd-1829-4be0-a2c2-0bd1a363f5fd")
+	)
+	(no_connect
+		(at 120.65 130.81)
+		(uuid "e5d50a26-dff8-41ca-8a4c-9166aee20434")
+	)
+	(no_connect
+		(at 120.65 113.03)
+		(uuid "e6fb596c-e53e-42b2-b00a-532931b27ba4")
+	)
+	(no_connect
 		(at 298.45 88.9)
 		(uuid "e7636519-29aa-477e-9239-a5171d87111c")
 	)
 	(no_connect
 		(at 227.33 118.11)
 		(uuid "e77ba944-c142-4e68-9394-857cf8455b90")
+	)
+	(no_connect
+		(at 120.65 213.36)
+		(uuid "e9bd70db-4b95-42eb-8c8d-08d8096105d3")
+	)
+	(no_connect
+		(at 298.45 146.05)
+		(uuid "ea858655-6945-4b6b-8251-4337dc04b361")
 	)
 	(no_connect
 		(at 227.33 138.43)
@@ -27566,6 +27862,14 @@
 	(no_connect
 		(at 298.45 99.06)
 		(uuid "f670cf6d-0de2-4e86-b87c-f4759776bbd3")
+	)
+	(no_connect
+		(at 298.45 166.37)
+		(uuid "f73fc764-f1bc-42bf-a90a-8796c7ae6339")
+	)
+	(no_connect
+		(at 120.65 210.82)
+		(uuid "fcdbede4-daed-4344-ac19-416d34263dc2")
 	)
 	(bus_entry
 		(at 97.79 26.67)
@@ -32993,7 +33297,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 381 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -33163,7 +33467,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "aaa_custom_library:PinSocket_1x02_P2.54mm_Vertical_jlcpcb_pnp_custom"
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
 			(at 386.08 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -33929,7 +34233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "U_VFBGA424_STM"
+		(property "Footprint" "stm32mp2:U_VFBGA424_STM"
 			(at 155.702 63.754 0)
 			(hide yes)
 			(show_name no)
@@ -35278,7 +35582,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_EuroQuartz_MQ2-2Pin_7.0x5.0mm_HandSoldering"
 			(at 218.44 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -35359,7 +35663,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 210.82 189.5348 0)
 			(hide yes)
 			(show_name no)
@@ -35439,7 +35743,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx04_Slide_Omron_A6H-4101_W6.15mm_P1.27mm"
 			(at 369.57 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -36921,7 +37225,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 201.93 174.9552 0)
 			(hide yes)
 			(show_name no)
@@ -37002,7 +37306,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 381 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -37779,7 +38083,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 381 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -38040,7 +38344,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 203.2 196.5452 0)
 			(hide yes)
 			(show_name no)
@@ -38277,7 +38581,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_SeikoEpson_FA238-4Pin_3.2x2.5mm"
 			(at 214.63 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -38554,7 +38858,7 @@
 				)
 			)
 		)
-		(property "Footprint" "U_VFBGA424_STM"
+		(property "Footprint" "stm32mp2:U_VFBGA424_STM"
 			(at 155.702 161.544 0)
 			(hide yes)
 			(show_name no)
@@ -39903,7 +40207,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_0402_1005Metric"
 			(at 381 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -40162,7 +40466,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 209.55 167.9448 0)
 			(hide yes)
 			(show_name no)
@@ -40330,7 +40634,7 @@
 				)
 			)
 		)
-		(property "Footprint" "U_VFBGA424_STM"
+		(property "Footprint" "stm32mp2:U_VFBGA424_STM"
 			(at 262.382 81.534 0)
 			(hide yes)
 			(show_name no)
