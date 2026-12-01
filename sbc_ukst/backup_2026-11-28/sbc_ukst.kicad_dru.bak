@@ -1,0 +1,171 @@
+(version 1)
+# Правила для платы STM32MP257DAK3, стек JLC06161H-1080B (6 слоёв), KiCad 9/10.
+# Синтаксис сверен с KiCad 10.0 (pcbnew/dialogs/panel_setup_rules_help_*.md).
+# Дата: 2026-11-15. Пояснения: hardware/kicad-rules-guide.md, цифры: hardware/stackup-impedance-mp257.md
+#
+# ДОПУЩЕНИЯ (поправить под свой проект):
+#  - SoC имеет позиционное обозначение U1, DDR3L чип U2. Если иначе, замените 'U1'/'U2'.
+#  - Слои: F.Cu=L1, In1.Cu=L2 GND, In2.Cu=L3, In3.Cu=L4 GND, In4.Cu=L5 PWR, B.Cu=L6.
+#  - Net classes созданы в Board Setup > Net Classes (см. гайд, раздел 3):
+#      DDR_SE55, DDR_DIFF100, DDR_B0, DDR_B1, DDR_AC,
+#      DIFF100 (DSI, Ethernet MDI), USB90, SE50, RGMII_TX, RGMII_RX, SDIO1, SDIO3, RF50, CAN
+#  - Дифпары названы с суффиксами _P/_N (или +/-), например /DDR/DDR_DQS0_P.
+#  - Порядок важен: ПОЗЖЕ записанное правило имеет ПРИОРИТЕТ; первое совпавшее снизу выигрывает.
+#    Поэтому общие правила сверху, частные (BGA, слои) ниже.
+
+# ---------------------------------------------------------------- 1. Технология JLC (6 слоёв)
+(rule "JLC min track"
+    (constraint track_width (min 0.09mm)))
+
+(rule "JLC min clearance"
+    (constraint clearance (min 0.09mm)))
+
+(rule "JLC via 0.15/0.25 (via-in-pad, filled+capped)"
+    (condition "A.Type == 'Via' && !A.isMicroVia()")
+    (constraint hole_size (min 0.15mm) (opt 0.15mm))
+    (constraint via_diameter (min 0.25mm) (opt 0.25mm)))
+
+(rule "JLC via hole to copper"
+    (constraint hole_clearance (min 0.2mm)))
+
+(rule "JLC hole to hole"
+    (constraint hole_to_hole (min 0.2mm)))
+
+# Только если перейдёте на HDI 1-го порядка: лазер 0.1 мм, площадка >= отверстие + 0.15
+(rule "JLC HDI microvia"
+    (condition "A.isMicroVia()")
+    (constraint hole_size (min 0.075mm) (opt 0.1mm) (max 0.15mm))
+    (constraint via_diameter (min 0.25mm) (opt 0.25mm)))
+
+# ---------------------------------------------------------------- 2. Импеданс: ширины по слоям
+# Ширина в Net Class задаёт значение для L1/L6 (микрополоска). Для L3 (In2.Cu) другие цифры:
+(rule "SE50 on L3"
+    (layer "In2.Cu")
+    (condition "A.hasNetclass('SE50') || A.hasNetclass('RGMII_*') || A.hasNetclass('SDIO*')")
+    (constraint track_width (min 0.11mm) (opt 0.118mm) (max 0.13mm)))
+
+(rule "DDR SE55 on L3"
+    (layer "In2.Cu")
+    (condition "A.hasNetclass('DDR_SE55')")
+    (constraint track_width (min 0.088mm) (opt 0.094mm) (max 0.10mm)))
+
+(rule "DIFF100 on L3"
+    (layer "In2.Cu")
+    (condition "A.hasNetclass('DIFF100') || A.hasNetclass('DDR_DIFF100')")
+    (constraint track_width (opt 0.09mm))
+    (constraint diff_pair_gap (min 0.18mm) (opt 0.20mm) (max 0.22mm)))
+
+(rule "USB90 on L3"
+    (layer "In2.Cu")
+    (condition "A.hasNetclass('USB90')")
+    (constraint track_width (opt 0.102mm))
+    (constraint diff_pair_gap (min 0.14mm) (opt 0.15mm) (max 0.17mm)))
+
+# Дифпары на L1/L6: зазор держим в узком окне (ширину даёт Net Class)
+(rule "DIFF100 gap outer"
+    (layer outer)
+    (condition "A.hasNetclass('DIFF100') || A.hasNetclass('DDR_DIFF100')")
+    (constraint diff_pair_gap (min 0.16mm) (opt 0.18mm) (max 0.20mm)))
+
+(rule "USB90 gap outer"
+    (layer outer)
+    (condition "A.hasNetclass('USB90')")
+    (constraint diff_pair_gap (min 0.14mm) (opt 0.15mm) (max 0.17mm)))
+
+# ---------------------------------------------------------------- 3. Дифпары: развязка и перекос в паре
+(rule "diff pair uncoupled"
+    (condition "A.inDiffPair('*')")
+    (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "intra-pair skew DSI/USB/MDI"
+    (condition "A.hasNetclass('DIFF100') || A.hasNetclass('USB90')")
+    (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+# DDR: ST просит не выравнивать P/N змейкой, но перекос в паре всё равно контролируем
+(rule "intra-pair skew DDR CK/DQS"
+    (condition "A.hasNetclass('DDR_DIFF100')")
+    (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+# Зазор от дифпары до чужих трасс (около 3 ширин, кроме своей пары)
+(rule "diff pair keep-away"
+    (condition "(A.hasNetclass('DIFF100') || A.hasNetclass('USB90')) && !AB.isCoupledDiffPair()")
+    (constraint clearance (min 0.27mm)))
+
+# ---------------------------------------------------------------- 4. DDR3L по ST AN5724
+# Изоляция 3S: S = 0.0764 мм (L1 над L2) -> 0.23 мм между DDR-трассами
+(rule "DDR 3S spacing"
+    (condition "A.hasNetclass('DDR_*') && B.hasNetclass('DDR_*') && !AB.isCoupledDiffPair()")
+    (constraint clearance (min 0.23mm)))
+
+# Байт 0: DQ0..7, DM0, DQS0_P/N; DQ/DM к DQS +-56 mil (1.42 мм). Длина включает Pad to die length.
+(rule "DDR byte0 match"
+    (condition "A.hasNetclass('DDR_B0')")
+    (constraint skew (max 1.42mm)))
+
+(rule "DDR byte1 match"
+    (condition "A.hasNetclass('DDR_B1')")
+    (constraint skew (max 1.42mm)))
+
+# Адрес/команды/управление + CK_P/N: к CK +-140 mil (3.55 мм)
+(rule "DDR addr/cmd to CK"
+    (condition "A.hasNetclass('DDR_AC')")
+    (constraint skew (max 3.55mm)))
+
+# DQS к CK +-475 mil (12.06 мм): все стробы и такт вместе
+(rule "DDR DQS to CK"
+    (condition "A.inDiffPair('*DDR_DQS*') || A.inDiffPair('*DDR_CK')")
+    (constraint skew (max 12.06mm)))
+
+# Данные байтов только на L1 (AN5724: данные на верхнем слое). Переходные в fanout разрешены.
+(rule "DDR data top only"
+    (condition "(A.hasNetclass('DDR_B0') || A.hasNetclass('DDR_B1')) && A.Type == 'Track' && !A.existsOnLayer('F.Cu')")
+    (constraint disallow track))
+
+# ---------------------------------------------------------------- 5. RGMII, SDIO (группы к своему такту)
+(rule "RGMII TX group"
+    (condition "A.hasNetclass('RGMII_TX')")
+    (constraint skew (max 2.5mm)))
+
+(rule "RGMII RX group"
+    (condition "A.hasNetclass('RGMII_RX')")
+    (constraint skew (max 2.5mm)))
+
+(rule "SDIO1 group"
+    (condition "A.hasNetclass('SDIO1')")
+    (constraint skew (max 2mm))
+    (constraint length (max 50mm)))
+
+(rule "SDIO3 group"
+    (condition "A.hasNetclass('SDIO3')")
+    (constraint skew (max 2mm))
+    (constraint length (max 50mm)))
+
+(rule "USB max via"
+    (condition "A.hasNetclass('USB90')")
+    (constraint via_count (max 2)))
+
+(rule "DSI max via"
+    (condition "A.hasNetclass('DIFF100') && A.inDiffPair('*DSI*')")
+    (constraint via_count (max 2)))
+
+# ---------------------------------------------------------------- 6. RF 50 Ом (копланар)
+(rule "RF50 coplanar gap"
+    (condition "A.hasNetclass('RF50')")
+    (constraint clearance (min 0.15mm) (opt 0.15mm))
+    (constraint via_count (max 0)))
+
+# ---------------------------------------------------------------- 7. Под BGA (самые частные, в конце)
+# Сужение трасс в матрице 0.5 мм: JLC допускает 3 mil в fanout BGA и 0.09 мм до площадки BGA.
+(rule "BGA neckdown U1"
+    (condition "A.intersectsCourtyard('U1')")
+    (constraint track_width (min 0.076mm) (opt 0.09mm))
+    (constraint clearance (min 0.076mm)))
+
+# Внутри BGA правило 3S для DDR ослабляется (ST: 2S/1.5S под BGA допустимо)
+(rule "DDR spacing under BGA"
+    (condition "A.hasNetclass('DDR_*') && B.hasNetclass('DDR_*') && (A.intersectsCourtyard('U1') || A.intersectsCourtyard('U2'))")
+    (constraint clearance (min 0.09mm)))
+
+(rule "BGA neckdown U2 (DDR3L 0.8 мм)"
+    (condition "A.intersectsCourtyard('U2')")
+    (constraint track_width (min 0.09mm)))

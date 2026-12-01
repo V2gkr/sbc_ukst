@@ -1,0 +1,230 @@
+(version 1)
+# Правила для платы STM32MP257DAK3, стек JLC06161H-1080B (6 слоёв), KiCad 10.
+# Дата: 2026-11-15, обновлено 2026-11-28 под имена цепей проекта sbc_ukst.
+# Пояснения: hardware/kicad-rules-guide.md, цифры: hardware/stackup-impedance-mp257.md
+#
+# 2026-11-28: в проекте пока НЕТ своих Net Classes (только Default), поэтому все условия
+# переписаны с A.hasNetclass('...') на имена цепей: A.NetName == '<шаблон>' (* и ? работают как wildcard).
+# Имена групп ниже (DDR_B0, USB90, ...) остались только в названиях правил.
+# Ширины на L1/L6, которые раньше давал Net Class, теперь заданы правилами (layer outer).
+#
+# Соответствие (группа -> цепи):
+#  SoC = U201, DDR3L = U202
+#  DDR_B0      /DDR3/SDRAM_DATA0..7, /DDR3/LDM, /DDR3/LDQS, /DDR3/LDQSN
+#  DDR_B1      /DDR3/SDRAM_DATA8..15, /DDR3/UDM, /DDR3/UDQS, /DDR3/UDSQN
+#  DDR_AC      /DDR3/SDRAM_ADDR*, SDRAM_BA*, SDRAM_SD* (SDNRAS/SDNCAS/SDNWE/SDNE0/SDCKE), SDRAM_ODT, SDRAM_CK, SDRAM_CKN
+#  DDR_DIFF100 /DDR3/SDRAM_CK*, /DDR3/LDQS*, /DDR3/UDQS*, /DDR3/UDSQN
+#  DDR_*       всё /DDR3/* (вкл. /DDR3/RESET) для правила 3S
+#  DIFF100     /DSI/DSI_*_? (CK, D0, D1), /Ethernet rgmii/MDI*
+#  USB90       /DSI/USB_? (SoC-ESD), /DSI/D_? (ESD-USB-C)
+#  RGMII_TX    /Ethernet rgmii/RGMII.TX* (SoC-резисторы) и Net-(U301-TX* (резисторы-PHY)
+#  RGMII_RX    /Ethernet rgmii/RGMII.RX* и Net-(U301-RX*
+#  SDIO1       /MCU/SDIO.* (SoC-резисторы) и Net-(J501-* (резисторы-microSD)
+#  SDIO3       /MCU/BT_SDIO.* (AP6256)
+#  RF50        /wifi bt/2.4GHz, Net-(U801-WL_BT_ANT), /LoRa/LORA_RF, Net-(U1201-RF)
+#
+# Слои: F.Cu=L1, In1.Cu=L2 GND, In2.Cu=L3, In3.Cu=L4 GND, In4.Cu=L5 PWR, B.Cu=L6.
+# Порядок важен: ПОЗЖЕ записанное правило имеет ПРИОРИТЕТ. Общие правила сверху, частные (BGA) ниже.
+
+# ---------------------------------------------------------------- 1. Технология JLC (6 слоёв)
+(rule "JLC min track"
+    (constraint track_width (min 0.09mm)))
+
+(rule "JLC min clearance"
+    (constraint clearance (min 0.09mm)))
+
+(rule "JLC via 0.15/0.25 (via-in-pad, filled+capped)"
+    (condition "A.Type == 'Via' && !A.isMicroVia()")
+    (constraint hole_size (min 0.15mm) (opt 0.15mm))
+    (constraint via_diameter (min 0.25mm) (opt 0.25mm)))
+
+(rule "JLC via hole to copper"
+    (constraint hole_clearance (min 0.2mm)))
+
+(rule "JLC hole to hole"
+    (constraint hole_to_hole (min 0.2mm)))
+
+# Только если перейдёте на HDI 1-го порядка: лазер 0.1 мм, площадка >= отверстие + 0.15
+(rule "JLC HDI microvia"
+    (condition "A.isMicroVia()")
+    (constraint hole_size (min 0.075mm) (opt 0.1mm) (max 0.15mm))
+    (constraint via_diameter (min 0.25mm) (opt 0.25mm)))
+
+# ---------------------------------------------------------------- 2. Импеданс: ширины по слоям
+# L1/L6 (микрополоска над L2 / L5)
+(rule "SE50 outer (RGMII, SDIO)"
+    (layer outer)
+    (condition "A.NetName == '/Ethernet rgmii/RGMII.TX*' || A.NetName == '/Ethernet rgmii/RGMII.RX*' || A.NetName == 'Net-(U301-TX*' || A.NetName == 'Net-(U301-RX*' || A.NetName == '/MCU/SDIO.*' || A.NetName == 'Net-(J501-*' || A.NetName == '/MCU/BT_SDIO.*'")
+    (constraint track_width (min 0.10mm) (opt 0.11mm) (max 0.12mm)))
+
+(rule "DDR SE55 outer"
+    (layer outer)
+    (condition "A.NetName == '/DDR3/SDRAM_DATA*' || A.NetName == '/DDR3/?DM' || A.NetName == '/DDR3/SDRAM_ADDR*' || A.NetName == '/DDR3/SDRAM_BA*' || A.NetName == '/DDR3/SDRAM_SD*' || A.NetName == '/DDR3/SDRAM_ODT'")
+    (constraint track_width (min 0.09mm) (opt 0.09mm) (max 0.10mm)))
+
+(rule "DIFF100 width outer (DSI, MDI, DDR CK/DQS)"
+    (layer outer)
+    (condition "A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*' || A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (constraint track_width (min 0.09mm) (opt 0.09mm) (max 0.10mm)))
+
+(rule "USB90 width outer"
+    (layer outer)
+    (condition "A.NetName == '/DSI/USB_?' || A.NetName == '/DSI/D_?'")
+    (constraint track_width (opt 0.11mm)))
+
+(rule "RF50 width outer"
+    (layer outer)
+    (condition "A.NetName == '/wifi bt/2.4GHz' || A.NetName == 'Net-(U801-WL_BT_ANT)' || A.NetName == '/LoRa/LORA_RF' || A.NetName == 'Net-(U1201-RF)'")
+    (constraint track_width (opt 0.102mm)))
+
+# L3 (In2.Cu, стриплайн у L2)
+(rule "SE50 on L3"
+    (layer "In2.Cu")
+    (condition "A.NetName == '/Ethernet rgmii/RGMII.TX*' || A.NetName == '/Ethernet rgmii/RGMII.RX*' || A.NetName == 'Net-(U301-TX*' || A.NetName == 'Net-(U301-RX*' || A.NetName == '/MCU/SDIO.*' || A.NetName == 'Net-(J501-*' || A.NetName == '/MCU/BT_SDIO.*'")
+    (constraint track_width (min 0.11mm) (opt 0.118mm) (max 0.13mm)))
+
+(rule "DDR SE55 on L3"
+    (layer "In2.Cu")
+    (condition "A.NetName == '/DDR3/SDRAM_DATA*' || A.NetName == '/DDR3/?DM' || A.NetName == '/DDR3/SDRAM_ADDR*' || A.NetName == '/DDR3/SDRAM_BA*' || A.NetName == '/DDR3/SDRAM_SD*' || A.NetName == '/DDR3/SDRAM_ODT'")
+    (constraint track_width (min 0.088mm) (opt 0.094mm) (max 0.10mm)))
+
+(rule "DIFF100 on L3"
+    (layer "In2.Cu")
+    (condition "A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*' || A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (constraint track_width (opt 0.09mm))
+    (constraint diff_pair_gap (min 0.18mm) (opt 0.20mm) (max 0.22mm)))
+
+(rule "USB90 on L3"
+    (layer "In2.Cu")
+    (condition "A.NetName == '/DSI/USB_?' || A.NetName == '/DSI/D_?'")
+    (constraint track_width (opt 0.102mm))
+    (constraint diff_pair_gap (min 0.14mm) (opt 0.15mm) (max 0.17mm)))
+
+# Дифпары на L1/L6: зазор в узком окне
+(rule "DIFF100 gap outer"
+    (layer outer)
+    (condition "A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*' || A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (constraint diff_pair_gap (min 0.16mm) (opt 0.18mm) (max 0.20mm)))
+
+(rule "USB90 gap outer"
+    (layer outer)
+    (condition "A.NetName == '/DSI/USB_?' || A.NetName == '/DSI/D_?'")
+    (constraint diff_pair_gap (min 0.14mm) (opt 0.15mm) (max 0.17mm)))
+
+# ---------------------------------------------------------------- 3. Дифпары: развязка и перекос в паре
+# KiCad узнаёт пару по суффиксу P/N (или +/-) с одинаковой базой. Сейчас опознаются:
+# DSI_*_P/N, MDI*_P/N, USB_P/N, D_P/D_N, CAN_P/N. DDR CK/DQS НЕ опознаются (SDRAM_CK/SDRAM_CKN,
+# LDQS/LDQSN, UDQS/UDSQN) — см. отчёт; пока их не переименовать, правила с within_diff_pairs для них молчат.
+(rule "diff pair uncoupled"
+    (condition "A.inDiffPair('*')")
+    (constraint diff_pair_uncoupled (max 3mm)))
+
+(rule "intra-pair skew DSI/USB/MDI"
+    (condition "A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*' || A.NetName == '/DSI/USB_?' || A.NetName == '/DSI/D_?'")
+    (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+# DDR: ST просит не выравнивать P/N змейкой, но перекос в паре всё равно контролируем
+(rule "intra-pair skew DDR CK/DQS"
+    (condition "A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (constraint skew (max 0.1mm) (within_diff_pairs)))
+
+# Зазор от дифпары до чужих трасс (около 3 ширин, кроме своей пары)
+(rule "diff pair keep-away"
+    (condition "(A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*' || A.NetName == '/DSI/USB_?' || A.NetName == '/DSI/D_?') && !AB.isCoupledDiffPair()")
+    (constraint clearance (min 0.27mm)))
+
+# ---------------------------------------------------------------- 4. DDR3L по ST AN5724
+# Изоляция 3S: S = 0.0764 мм (L1 над L2) -> 0.23 мм между DDR-трассами
+(rule "DDR 3S spacing"
+    (condition "A.NetName == '/DDR3/*' && B.NetName == '/DDR3/*' && !AB.isCoupledDiffPair()")
+    (constraint clearance (min 0.23mm)))
+
+# Байт 0: DQ0..7, LDM, LDQS/LDQSN (по выводам U202: E3,F7,F2,F8,H3,H8,G2,H7 / E7 / F3,G3)
+# DQ/DM к DQS +-56 mil (1.42 мм). Длина включает Pad to die length.
+(rule "DDR byte0 match"
+    (condition "(A.NetName == '/DDR3/SDRAM_DATA?' && A.NetName != '/DDR3/SDRAM_DATA8' && A.NetName != '/DDR3/SDRAM_DATA9') || A.NetName == '/DDR3/LDM' || A.NetName == '/DDR3/LDQS*'")
+    (constraint skew (max 1.42mm)))
+
+# Байт 1: DQ8..15, UDM, UDQS/UDSQN
+(rule "DDR byte1 match"
+    (condition "A.NetName == '/DDR3/SDRAM_DATA8' || A.NetName == '/DDR3/SDRAM_DATA9' || A.NetName == '/DDR3/SDRAM_DATA1?' || A.NetName == '/DDR3/UDM' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (constraint skew (max 1.42mm)))
+
+# Адрес/команды/управление + CK/CKN: к CK +-140 mil (3.55 мм). RESET сюда не входит (асинхронный).
+(rule "DDR addr/cmd to CK"
+    (condition "A.NetName == '/DDR3/SDRAM_ADDR*' || A.NetName == '/DDR3/SDRAM_BA*' || A.NetName == '/DDR3/SDRAM_SD*' || A.NetName == '/DDR3/SDRAM_ODT' || A.NetName == '/DDR3/SDRAM_CK*'")
+    (constraint skew (max 3.55mm)))
+
+# DQS к CK +-475 mil (12.06 мм): все стробы и такт вместе
+(rule "DDR DQS to CK"
+    (condition "A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN' || A.NetName == '/DDR3/SDRAM_CK*'")
+    (constraint skew (max 12.06mm)))
+
+# Данные байтов только на L1 (AN5724: данные на верхнем слое). Переходные в fanout разрешены.
+(rule "DDR data top only"
+    (condition "(A.NetName == '/DDR3/SDRAM_DATA*' || A.NetName == '/DDR3/?DM' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN') && A.Type == 'Track' && !A.existsOnLayer('F.Cu')")
+    (constraint disallow track))
+
+# ---------------------------------------------------------------- 5. RGMII, SDIO (группы к своему такту)
+# На RGMII и SDIO1 стоят последовательные резисторы, поэтому у каждой линии две цепи.
+# KiCad не складывает длину через резистор: выравниваем каждый участок отдельно.
+(rule "RGMII TX group (SoC side)"
+    (condition "A.NetName == '/Ethernet rgmii/RGMII.TX*'")
+    (constraint skew (max 2.5mm)))
+
+(rule "RGMII TX group (PHY side)"
+    (condition "A.NetName == 'Net-(U301-TX*'")
+    (constraint skew (max 2.5mm)))
+
+(rule "RGMII RX group (SoC side)"
+    (condition "A.NetName == '/Ethernet rgmii/RGMII.RX*'")
+    (constraint skew (max 2.5mm)))
+
+(rule "RGMII RX group (PHY side)"
+    (condition "A.NetName == 'Net-(U301-RX*'")
+    (constraint skew (max 2.5mm)))
+
+(rule "SDIO1 group (SoC side)"
+    (condition "A.NetName == '/MCU/SDIO.*'")
+    (constraint skew (max 2mm))
+    (constraint length (max 50mm)))
+
+(rule "SDIO1 group (card side)"
+    (condition "A.NetName == 'Net-(J501-*'")
+    (constraint skew (max 2mm))
+    (constraint length (max 50mm)))
+
+(rule "SDIO3 group (AP6256)"
+    (condition "A.NetName == '/MCU/BT_SDIO.*'")
+    (constraint skew (max 2mm))
+    (constraint length (max 50mm)))
+
+(rule "USB max via"
+    (condition "A.NetName == '/DSI/USB_?' || A.NetName == '/DSI/D_?'")
+    (constraint via_count (max 2)))
+
+(rule "DSI max via"
+    (condition "A.NetName == '/DSI/DSI_*_?'")
+    (constraint via_count (max 2)))
+
+# ---------------------------------------------------------------- 6. RF 50 Ом (копланар)
+(rule "RF50 coplanar gap"
+    (condition "A.NetName == '/wifi bt/2.4GHz' || A.NetName == 'Net-(U801-WL_BT_ANT)' || A.NetName == '/LoRa/LORA_RF' || A.NetName == 'Net-(U1201-RF)'")
+    (constraint clearance (min 0.15mm) (opt 0.15mm))
+    (constraint via_count (max 0)))
+
+# ---------------------------------------------------------------- 7. Под BGA (самые частные, в конце)
+# Сужение трасс в матрице 0.5 мм: JLC допускает 3 mil в fanout BGA и 0.09 мм до площадки BGA.
+(rule "BGA neckdown U201"
+    (condition "A.intersectsCourtyard('U201')")
+    (constraint track_width (min 0.076mm) (opt 0.09mm))
+    (constraint clearance (min 0.076mm)))
+
+# Внутри BGA правило 3S для DDR ослабляется (ST: 2S/1.5S под BGA допустимо)
+(rule "DDR spacing under BGA"
+    (condition "A.NetName == '/DDR3/*' && B.NetName == '/DDR3/*' && (A.intersectsCourtyard('U201') || A.intersectsCourtyard('U202'))")
+    (constraint clearance (min 0.09mm)))
+
+(rule "BGA neckdown U202 (DDR3L 0.8 мм)"
+    (condition "A.intersectsCourtyard('U202')")
+    (constraint track_width (min 0.09mm)))

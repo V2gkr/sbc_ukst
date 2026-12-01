@@ -4,7 +4,15 @@
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
-    "hidden_nets": [],
+    "hidden_nets": [
+      "/DDR3/SDRAM_CK",
+      "/DDR3/SDRAM_CKN",
+      "/DDR3/UDSQN",
+      "/DDR3/UDQS",
+      "/DDR3/LDQS",
+      "/DDR3/LDQSN",
+      "/DDR3/RESET"
+    ],
     "high_contrast_mode": 0,
     "net_color_mode": 1,
     "opacity": {
@@ -53,7 +61,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
+    "visible_layers": "ffffffff_ffffffff_fffffff7_ffffffdf",
     "zone_display_mode": 0
   },
   "git": {
@@ -77,6 +85,10 @@
       false,
       false,
       false,
+      false,
+      false,
+      false,
+      false,
       false
     ],
     "col_order": [
@@ -89,7 +101,11 @@
       6,
       7,
       8,
-      9
+      9,
+      10,
+      11,
+      12,
+      13
     ],
     "col_widths": [],
     "custom_group_rules": [],
