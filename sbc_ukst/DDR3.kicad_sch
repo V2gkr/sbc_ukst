@@ -22306,7 +22306,7 @@
 		)
 		(uuid "08940654-6b1f-4cd1-80c1-c83366dee406")
 	)
-	(label "UDSQN"
+	(label "UDQS_N"
 		(at 107.95 196.85 180)
 		(effects
 			(font
@@ -22316,7 +22316,7 @@
 		)
 		(uuid "0cab1c22-7ced-4369-9b20-f1ecdde49925")
 	)
-	(label "LDQS"
+	(label "LDQS_P"
 		(at 254 154.94 180)
 		(effects
 			(font
@@ -22336,7 +22336,7 @@
 		)
 		(uuid "0e8f471c-0b88-4f70-a885-4fd1d342a28f")
 	)
-	(label "LDQS"
+	(label "LDQS_P"
 		(at 107.95 186.69 180)
 		(effects
 			(font
@@ -22436,7 +22436,7 @@
 		)
 		(uuid "26a61d80-044f-4b05-88ab-4e9005d87e88")
 	)
-	(label "SDRAM_CK"
+	(label "SDRAM_CK_P"
 		(at 87.63 128.27 180)
 		(effects
 			(font
@@ -22666,7 +22666,7 @@
 		)
 		(uuid "43174efd-a99b-4da2-b82d-97fa454662ac")
 	)
-	(label "UDQS"
+	(label "UDQS_P"
 		(at 107.95 184.15 180)
 		(effects
 			(font
@@ -22736,7 +22736,7 @@
 		)
 		(uuid "4e54ed4c-6707-466b-aa50-20631ec99262")
 	)
-	(label "SDRAM_CKN"
+	(label "SDRAM_CK_N"
 		(at 87.63 125.73 180)
 		(effects
 			(font
@@ -22906,7 +22906,7 @@
 		)
 		(uuid "72dbce4c-1fe6-48f3-adc0-da8a9ba68ddf")
 	)
-	(label "SDRAM_CKN"
+	(label "SDRAM_CK_N"
 		(at 152.4 151.13 0)
 		(effects
 			(font
@@ -23086,7 +23086,7 @@
 		)
 		(uuid "8d53fa13-541c-4e9f-b517-5b14a0486b37")
 	)
-	(label "UDQS"
+	(label "UDQS_P"
 		(at 254 162.56 180)
 		(effects
 			(font
@@ -23166,7 +23166,7 @@
 		)
 		(uuid "9f38db59-c564-49bb-af0d-d7cf2bacdd2f")
 	)
-	(label "UDSQN"
+	(label "UDQS_N"
 		(at 254 165.1 180)
 		(effects
 			(font
@@ -23256,7 +23256,7 @@
 		)
 		(uuid "b9587366-8526-4bd7-97d7-635dc3713fef")
 	)
-	(label "SDRAM_CK"
+	(label "SDRAM_CK_P"
 		(at 193.04 185.42 0)
 		(effects
 			(font
@@ -23286,7 +23286,7 @@
 		)
 		(uuid "bf127161-e8a7-4d6f-85ab-a2360ae0d44a")
 	)
-	(label "SDRAM_CKN"
+	(label "SDRAM_CK_N"
 		(at 193.04 187.96 0)
 		(effects
 			(font
@@ -23366,7 +23366,7 @@
 		)
 		(uuid "d67e0cca-f255-4360-9bfb-a9538e494f4a")
 	)
-	(label "SDRAM_CK"
+	(label "SDRAM_CK_P"
 		(at 152.4 146.05 0)
 		(effects
 			(font
@@ -23396,7 +23396,7 @@
 		)
 		(uuid "d81304e6-1937-4a6e-8771-6c1bc8e2fc95")
 	)
-	(label "LDQSN"
+	(label "LDQS_N"
 		(at 254 157.48 180)
 		(effects
 			(font
@@ -23466,7 +23466,7 @@
 		)
 		(uuid "e7defc73-b628-4b36-aa35-d3c2fc2bfd68")
 	)
-	(label "LDQSN"
+	(label "LDQS_N"
 		(at 107.95 199.39 180)
 		(effects
 			(font

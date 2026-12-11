@@ -10,10 +10,10 @@
 #
 # Соответствие (группа -> цепи):
 #  SoC = U201, DDR3L = U202
-#  DDR_B0      /DDR3/SDRAM_DATA0..7, /DDR3/LDM, /DDR3/LDQS, /DDR3/LDQSN
-#  DDR_B1      /DDR3/SDRAM_DATA8..15, /DDR3/UDM, /DDR3/UDQS, /DDR3/UDSQN
-#  DDR_AC      /DDR3/SDRAM_ADDR*, SDRAM_BA*, SDRAM_SD* (SDNRAS/SDNCAS/SDNWE/SDNE0/SDCKE), SDRAM_ODT, SDRAM_CK, SDRAM_CKN
-#  DDR_DIFF100 /DDR3/SDRAM_CK*, /DDR3/LDQS*, /DDR3/UDQS*, /DDR3/UDSQN
+#  DDR_B0      /DDR3/SDRAM_DATA0..7, /DDR3/LDM, /DDR3/LDQS_P, /DDR3/LDQS_N
+#  DDR_B1      /DDR3/SDRAM_DATA8..15, /DDR3/UDM, /DDR3/UDQS_P, /DDR3/UDQS_N
+#  DDR_AC      /DDR3/SDRAM_ADDR*, SDRAM_BA*, SDRAM_SD* (SDNRAS/SDNCAS/SDNWE/SDNE0/SDCKE), SDRAM_ODT, SDRAM_CK_P, SDRAM_CK_N
+#  DDR_DIFF100 /DDR3/SDRAM_CK*, /DDR3/LDQS*, /DDR3/UDQS*
 #  DDR_*       всё /DDR3/* (вкл. /DDR3/RESET) для правила 3S
 #  DIFF100     /DSI/DSI_*_? (CK, D0, D1), /Ethernet rgmii/MDI*
 #  USB90       /DSI/USB_? (SoC-ESD), /DSI/D_? (ESD-USB-C)
@@ -64,7 +64,7 @@
 
 (rule "DIFF100 width outer (DSI, MDI, DDR CK/DQS)"
     (layer outer)
-    (condition "A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*' || A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (condition "A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*' || A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*'")
     (constraint track_width (min 0.09mm) (opt 0.09mm) (max 0.10mm)))
 
 (rule "USB90 width outer"
@@ -103,7 +103,7 @@
 # 2026-12-11: DDR CK/DQS (DDR_CK, DDR_DQS) на L3: 0.15 мм, зазор в паре 0.12 мм
 (rule "DDR CK/DQS on L3"
     (layer "In2.Cu")
-    (condition "A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (condition "A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*'")
     (constraint track_width (min 0.14mm) (opt 0.15mm) (max 0.16mm))
     (constraint diff_pair_gap (min 0.11mm) (opt 0.12mm) (max 0.13mm)))
 
@@ -116,7 +116,7 @@
 # Дифпары на L1/L6: зазор в узком окне
 (rule "DIFF100 gap outer"
     (layer outer)
-    (condition "A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*' || A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (condition "A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*' || A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*'")
     (constraint diff_pair_gap (min 0.16mm) (opt 0.18mm) (max 0.20mm)))
 
 (rule "USB90 gap outer"
@@ -126,8 +126,7 @@
 
 # ---------------------------------------------------------------- 3. Дифпары: развязка и перекос в паре
 # KiCad узнаёт пару по суффиксу P/N (или +/-) с одинаковой базой. Сейчас опознаются:
-# DSI_*_P/N, MDI*_P/N, USB_P/N, D_P/D_N, CAN_P/N. DDR CK/DQS НЕ опознаются (SDRAM_CK/SDRAM_CKN,
-# LDQS/LDQSN, UDQS/UDSQN) — см. отчёт; пока их не переименовать, правила с within_diff_pairs для них молчат.
+# DSI_*_P/N, MDI*_P/N, USB_P/N, D_P/D_N, CAN_P/N, а с 2026-12-11 и DDR: SDRAM_CK_P/N, LDQS_P/N, UDQS_P/N.
 (rule "diff pair uncoupled"
     (condition "A.inDiffPair('*')")
     (constraint diff_pair_uncoupled (max 3mm)))
@@ -138,7 +137,7 @@
 
 # DDR: ST просит не выравнивать P/N змейкой, но перекос в паре всё равно контролируем
 (rule "intra-pair skew DDR CK/DQS"
-    (condition "A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (condition "A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*'")
     (constraint skew (max 0.1mm) (within_diff_pairs)))
 
 # Зазор от дифпары до чужих трасс (около 3 ширин, кроме своей пары)
@@ -152,31 +151,31 @@
     (condition "A.NetName == '/DDR3/*' && B.NetName == '/DDR3/*' && !AB.isCoupledDiffPair()")
     (constraint clearance (min 0.23mm)))
 
-# Байт 0: DQ0..7, LDM, LDQS/LDQSN (по выводам U202: E3,F7,F2,F8,H3,H8,G2,H7 / E7 / F3,G3)
+# Байт 0: DQ0..7, LDM, LDQS_P/N (по выводам U202: E3,F7,F2,F8,H3,H8,G2,H7 / E7 / F3,G3)
 # DQ/DM к DQS +-56 mil (1.42 мм). Длина включает Pad to die length.
 (rule "DDR byte0 match"
     (condition "(A.NetName == '/DDR3/SDRAM_DATA?' && A.NetName != '/DDR3/SDRAM_DATA8' && A.NetName != '/DDR3/SDRAM_DATA9') || A.NetName == '/DDR3/LDM' || A.NetName == '/DDR3/LDQS*'")
     (constraint skew (max 1.42mm)))
 
-# Байт 1: DQ8..15, UDM, UDQS/UDSQN
+# Байт 1: DQ8..15, UDM, UDQS_P/N
 (rule "DDR byte1 match"
-    (condition "A.NetName == '/DDR3/SDRAM_DATA8' || A.NetName == '/DDR3/SDRAM_DATA9' || A.NetName == '/DDR3/SDRAM_DATA1?' || A.NetName == '/DDR3/UDM' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (condition "A.NetName == '/DDR3/SDRAM_DATA8' || A.NetName == '/DDR3/SDRAM_DATA9' || A.NetName == '/DDR3/SDRAM_DATA1?' || A.NetName == '/DDR3/UDM' || A.NetName == '/DDR3/UDQS*'")
     (constraint skew (max 1.42mm)))
 
-# Адрес/команды/управление + CK/CKN: к CK +-140 mil (3.55 мм). RESET сюда не входит (асинхронный).
+# Адрес/команды/управление + CK_P/N: к CK +-140 mil (3.55 мм). RESET сюда не входит (асинхронный).
 (rule "DDR addr/cmd to CK"
     (condition "A.NetName == '/DDR3/SDRAM_ADDR*' || A.NetName == '/DDR3/SDRAM_BA*' || A.NetName == '/DDR3/SDRAM_SD*' || A.NetName == '/DDR3/SDRAM_ODT' || A.NetName == '/DDR3/SDRAM_CK*'")
     (constraint skew (max 3.55mm)))
 
 # DQS к CK +-475 mil (12.06 мм): все стробы и такт вместе
 (rule "DDR DQS to CK"
-    (condition "A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN' || A.NetName == '/DDR3/SDRAM_CK*'")
+    (condition "A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/SDRAM_CK*'")
     (constraint skew (max 12.06mm)))
 
 # Данные байтов только на L1 (AN5724: данные на верхнем слое). Переходные в fanout разрешены.
 # 2026-12-11: ОТКЛЮЧЕНО, данные и DQS теперь ведутся по L3 (стриплайн 0.15 мм).
 #(rule "DDR data top only"
-#    (condition "(A.NetName == '/DDR3/SDRAM_DATA*' || A.NetName == '/DDR3/?DM' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN') && A.Type == 'Track' && !A.existsOnLayer('F.Cu')")
+#    (condition "(A.NetName == '/DDR3/SDRAM_DATA*' || A.NetName == '/DDR3/?DM' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*') && A.Type == 'Track' && !A.existsOnLayer('F.Cu')")
 #    (constraint disallow track))
 
 # ---------------------------------------------------------------- 5. RGMII, SDIO (группы к своему такту)
