@@ -228,6 +228,8 @@
 
 # ---------------------------------------------------------------- 7. Под BGA (самые частные, в конце)
 # Сужение трасс в матрице 0.5 мм: JLC допускает 3 mil в fanout BGA и 0.09 мм до площадки BGA.
+# Маршрутизатор берёт ширину в точке старта/смены слоя: начатая под U201 трасса остаётся 0.09 и вне BGA.
+# После выхода из BGA ширину приводит к правилам Edit > Edit Track & Via Properties > "net class / custom rule values".
 (rule "BGA neckdown U201"
     (condition "A.intersectsCourtyard('U201')")
     (constraint track_width (min 0.076mm) (opt 0.09mm))
@@ -238,6 +240,9 @@
     (condition "A.NetName == '/DDR3/*' && B.NetName == '/DDR3/*' && (A.intersectsCourtyard('U201') || A.intersectsCourtyard('U202'))")
     (constraint clearance (min 0.09mm)))
 
+# 2026-12-11: только L1/L6. На шаге 0.8 мм трасса 0.15 на L3 проходит между via (0.8-0.25=0.55 мм),
+# а правило без layer перебивало 0.15 на L3 и маршрутизатор брал 0.09.
 (rule "BGA neckdown U202 (DDR3L 0.8 мм)"
+    (layer outer)
     (condition "A.intersectsCourtyard('U202')")
     (constraint track_width (min 0.09mm)))
