@@ -83,16 +83,29 @@
     (condition "A.NetName == '/Ethernet rgmii/RGMII.TX*' || A.NetName == '/Ethernet rgmii/RGMII.RX*' || A.NetName == 'Net-(U301-TX*' || A.NetName == 'Net-(U301-RX*' || A.NetName == '/MCU/SDIO.*' || A.NetName == 'Net-(J501-*' || A.NetName == '/MCU/BT_SDIO.*'")
     (constraint track_width (min 0.11mm) (opt 0.118mm) (max 0.13mm)))
 
-(rule "DDR SE55 on L3"
+(rule "DDR AC SE55 on L3"
     (layer "In2.Cu")
-    (condition "A.NetName == '/DDR3/SDRAM_DATA*' || A.NetName == '/DDR3/?DM' || A.NetName == '/DDR3/SDRAM_ADDR*' || A.NetName == '/DDR3/SDRAM_BA*' || A.NetName == '/DDR3/SDRAM_SD*' || A.NetName == '/DDR3/SDRAM_ODT'")
+    (condition "A.NetName == '/DDR3/SDRAM_ADDR*' || A.NetName == '/DDR3/SDRAM_BA*' || A.NetName == '/DDR3/SDRAM_SD*' || A.NetName == '/DDR3/SDRAM_ODT'")
     (constraint track_width (min 0.088mm) (opt 0.094mm) (max 0.10mm)))
+
+# 2026-12-11: данные DDR (DDR_B0/B1) на L3 шириной 0.15 мм по расчёту Vova (стриплайн)
+(rule "DDR data on L3"
+    (layer "In2.Cu")
+    (condition "A.NetName == '/DDR3/SDRAM_DATA*' || A.NetName == '/DDR3/?DM'")
+    (constraint track_width (min 0.14mm) (opt 0.15mm) (max 0.16mm)))
 
 (rule "DIFF100 on L3"
     (layer "In2.Cu")
-    (condition "A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*' || A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (condition "A.NetName == '/DSI/DSI_*_?' || A.NetName == '/Ethernet rgmii/MDI*'")
     (constraint track_width (opt 0.09mm))
     (constraint diff_pair_gap (min 0.18mm) (opt 0.20mm) (max 0.22mm)))
+
+# 2026-12-11: DDR CK/DQS (DDR_CK, DDR_DQS) на L3: 0.15 мм, зазор в паре 0.12 мм
+(rule "DDR CK/DQS on L3"
+    (layer "In2.Cu")
+    (condition "A.NetName == '/DDR3/SDRAM_CK*' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN'")
+    (constraint track_width (min 0.14mm) (opt 0.15mm) (max 0.16mm))
+    (constraint diff_pair_gap (min 0.11mm) (opt 0.12mm) (max 0.13mm)))
 
 (rule "USB90 on L3"
     (layer "In2.Cu")
@@ -161,9 +174,10 @@
     (constraint skew (max 12.06mm)))
 
 # Данные байтов только на L1 (AN5724: данные на верхнем слое). Переходные в fanout разрешены.
-(rule "DDR data top only"
-    (condition "(A.NetName == '/DDR3/SDRAM_DATA*' || A.NetName == '/DDR3/?DM' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN') && A.Type == 'Track' && !A.existsOnLayer('F.Cu')")
-    (constraint disallow track))
+# 2026-12-11: ОТКЛЮЧЕНО, данные и DQS теперь ведутся по L3 (стриплайн 0.15 мм).
+#(rule "DDR data top only"
+#    (condition "(A.NetName == '/DDR3/SDRAM_DATA*' || A.NetName == '/DDR3/?DM' || A.NetName == '/DDR3/LDQS*' || A.NetName == '/DDR3/UDQS*' || A.NetName == '/DDR3/UDSQN') && A.Type == 'Track' && !A.existsOnLayer('F.Cu')")
+#    (constraint disallow track))
 
 # ---------------------------------------------------------------- 5. RGMII, SDIO (группы к своему такту)
 # На RGMII и SDIO1 стоят последовательные резисторы, поэтому у каждой линии две цепи.
