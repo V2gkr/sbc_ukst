@@ -7302,16 +7302,6 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 156.21) (xy 243.84 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f08d660-a7fc-4bd9-b62c-11784bb06344")
-	)
-	(wire
-		(pts
 			(xy 254 34.29) (xy 254 36.83)
 		)
 		(stroke
@@ -7322,7 +7312,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 165.1) (xy 252.73 165.1)
+			(xy 264.16 165.1) (xy 252.73 165.1)
 		)
 		(stroke
 			(width 0)
@@ -7362,7 +7352,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 163.83) (xy 243.84 165.1)
+			(xy 264.16 162.56) (xy 264.16 165.1)
 		)
 		(stroke
 			(width 0)
@@ -7842,6 +7832,16 @@
 	)
 	(wire
 		(pts
+			(xy 250.19 166.37) (xy 250.19 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bebe7769-9fbc-4454-a623-e1e8274cdaaf")
+	)
+	(wire
+		(pts
 			(xy 43.18 104.14) (xy 67.31 104.14)
 		)
 		(stroke
@@ -8222,7 +8222,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 154.94) (xy 252.73 154.94)
+			(xy 264.16 154.94) (xy 252.73 154.94)
 		)
 		(stroke
 			(width 0)
@@ -13546,7 +13546,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 243.84 160.02 0)
+		(at 264.16 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13556,7 +13556,7 @@
 		(dnp no)
 		(uuid "9420b1a2-374c-4b70-af15-f60dafaa5a82")
 		(property "Reference" "C320"
-			(at 246.126 158.496 0)
+			(at 266.446 157.226 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13567,7 +13567,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 246.126 161.036 0)
+			(at 266.446 159.766 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13578,7 +13578,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 244.8052 163.83 0)
+			(at 265.1252 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13589,7 +13589,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 160.02 0)
+			(at 264.16 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13600,7 +13600,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 243.84 160.02 0)
+			(at 264.16 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15749,6 +15749,83 @@
 			(project "sbc_ukst"
 				(path "/d33d6e1f-e18a-4795-a869-09cae8a7419a/5d66f95f-1f0a-4d06-bb70-ea418dfe04b7"
 					(reference "#PWR0341")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 250.19 166.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e6b2b72c-25c7-4fca-8cb0-2b4a6fa1dbd9")
+		(property "Reference" "#PWR0309"
+			(at 250.19 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 245.364 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 250.19 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bddb52ab-10e4-43c3-8599-130168404b3c")
+		)
+		(instances
+			(project "sbc_ukst"
+				(path "/d33d6e1f-e18a-4795-a869-09cae8a7419a/5d66f95f-1f0a-4d06-bb70-ea418dfe04b7"
+					(reference "#PWR0309")
 					(unit 1)
 				)
 			)

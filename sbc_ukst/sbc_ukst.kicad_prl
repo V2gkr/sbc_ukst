@@ -5,13 +5,8 @@
     "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [
-      "/DDR3/SDRAM_CK",
-      "/DDR3/SDRAM_CKN",
       "/DDR3/UDSQN",
-      "/DDR3/UDQS",
-      "/DDR3/LDQS",
-      "/DDR3/LDQSN",
-      "/DDR3/RESET"
+      "/DDR3/UDQS"
     ],
     "high_contrast_mode": 0,
     "net_color_mode": 1,
@@ -61,7 +56,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_fffffff7_ffffffdf",
+    "visible_layers": "ffffffff_ffffffff_fffffff5_ff7fff5f",
     "zone_display_mode": 0
   },
   "git": {
