@@ -19698,6 +19698,16 @@
 	)
 	(wire
 		(pts
+			(xy 255.27 134.62) (xy 240.03 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b06b0d9-082e-4c6a-b13c-f309af9a565b")
+	)
+	(wire
+		(pts
 			(xy 255.27 185.42) (xy 247.65 185.42)
 		)
 		(stroke
@@ -21158,16 +21168,6 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 134.62) (xy 255.27 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9e11c649-8cfe-4fd4-9c36-e83c38f3bdd5")
-	)
-	(wire
-		(pts
 			(xy 87.63 67.31) (xy 72.39 67.31)
 		)
 		(stroke
@@ -22247,7 +22247,7 @@
 		(uuid "fef09d26-8c86-4160-a3d3-152d3b6595de")
 	)
 	(label "SDRAM_DATA9"
-		(at 19.05 181.61 0)
+		(at 19.05 194.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22327,7 +22327,7 @@
 		(uuid "0e6ed536-3125-4e3c-a757-89c8f2b578a7")
 	)
 	(label "SDRAM_DATA14"
-		(at 19.05 194.31 0)
+		(at 19.05 179.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22387,7 +22387,7 @@
 		(uuid "15b92cce-3465-47bf-bd10-74fa84e3c623")
 	)
 	(label "SDRAM_DATA13"
-		(at 19.05 191.77 0)
+		(at 19.05 189.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22407,7 +22407,7 @@
 		(uuid "19d24682-1966-4e92-b407-be9b2bffeefe")
 	)
 	(label "SDRAM_DATA8"
-		(at 19.05 179.07 0)
+		(at 19.05 186.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22417,7 +22417,7 @@
 		(uuid "1e1cef32-36f3-4bbd-8fc0-346add191fcf")
 	)
 	(label "SDRAM_DATA5"
-		(at 19.05 171.45 0)
+		(at 19.05 163.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22447,7 +22447,7 @@
 		(uuid "26eae9d6-bd42-4280-89ac-79cd934618e6")
 	)
 	(label "SDRAM_DATA11"
-		(at 19.05 186.69 0)
+		(at 19.05 191.77 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22467,7 +22467,7 @@
 		(uuid "2a683932-01ea-4f3f-8c7a-367d80ecf980")
 	)
 	(label "SDRAM_DATA1"
-		(at 19.05 161.29 0)
+		(at 19.05 173.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22597,7 +22597,7 @@
 		(uuid "3f8d1258-b43f-4408-b26e-34cb617b56fc")
 	)
 	(label "SDRAM_DATA7"
-		(at 19.05 176.53 0)
+		(at 19.05 158.75 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22717,7 +22717,7 @@
 		(uuid "4d3c5dd4-feda-4366-8c34-f1bc903135f1")
 	)
 	(label "SDRAM_DATA0"
-		(at 19.05 158.75 0)
+		(at 19.05 176.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22747,7 +22747,7 @@
 		(uuid "4f626642-7fab-4364-bb26-4a928775fd49")
 	)
 	(label "SDRAM_DATA4"
-		(at 19.05 168.91 0)
+		(at 19.05 166.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -22817,7 +22817,7 @@
 		(uuid "60b4bd05-642a-4418-aa11-614b28e97a65")
 	)
 	(label "SDRAM_DATA6"
-		(at 19.05 173.99 0)
+		(at 19.05 161.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -23307,7 +23307,7 @@
 		(uuid "c72ce0bc-e9ea-47d0-94e2-89375d71ee60")
 	)
 	(label "SDRAM_DATA12"
-		(at 19.05 189.23 0)
+		(at 19.05 181.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -23437,7 +23437,7 @@
 		(uuid "e3048d5c-5b8d-4b2c-b424-b72c72422e16")
 	)
 	(label "SDRAM_DATA2"
-		(at 19.05 163.83 0)
+		(at 19.05 171.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -23457,7 +23457,7 @@
 		(uuid "e533d7ad-25ac-41cf-9e14-32cff3f94483")
 	)
 	(label "SDRAM_DATA3"
-		(at 19.05 166.37 0)
+		(at 19.05 168.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
