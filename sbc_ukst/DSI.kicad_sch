@@ -13362,7 +13362,7 @@
 				)
 			)
 		)
-		(property "Footprint" "stm32mp2:U_VFBGA424_STM"
+		(property "Footprint" "sbc_ukst:U_VFBGA424_STM_P023"
 			(at 38.862 23.114 0)
 			(hide yes)
 			(show_name no)

@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "Library") (type "KiCad") (uri "/home/vovchik/Documents/kicad_library/my_lib/Library.pretty") (options "") (descr ""))
 	(lib (name "ap6256") (type "KiCad") (uri "/home/vovchik/Documents/kicad_library/my_lib/ap6256.pretty") (options "") (descr ""))
+	(lib (name "sbc_ukst") (type "KiCad") (uri "${KIPRJMOD}/libs/sbc_ukst.pretty") (options "") (descr "Project-local footprints"))
 )

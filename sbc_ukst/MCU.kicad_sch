@@ -34233,7 +34233,7 @@
 				)
 			)
 		)
-		(property "Footprint" "stm32mp2:U_VFBGA424_STM"
+		(property "Footprint" "sbc_ukst:U_VFBGA424_STM_P023"
 			(at 155.702 63.754 0)
 			(hide yes)
 			(show_name no)
@@ -38858,7 +38858,7 @@
 				)
 			)
 		)
-		(property "Footprint" "stm32mp2:U_VFBGA424_STM"
+		(property "Footprint" "sbc_ukst:U_VFBGA424_STM_P023"
 			(at 155.702 161.544 0)
 			(hide yes)
 			(show_name no)
@@ -40634,7 +40634,7 @@
 				)
 			)
 		)
-		(property "Footprint" "stm32mp2:U_VFBGA424_STM"
+		(property "Footprint" "sbc_ukst:U_VFBGA424_STM_P023"
 			(at 262.382 81.534 0)
 			(hide yes)
 			(show_name no)
